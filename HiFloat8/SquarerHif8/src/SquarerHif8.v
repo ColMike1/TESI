@@ -1,11 +1,12 @@
 module squarer_Hif8(
-    input wire [7:0] hif8_in,
-    output wire [7:0] hif8_res
+    input wire [7:0] hif8_in,   // [1 bit (sign), 6 bit (exponent in 2scomplement), 3 bit (mantissa)]
+    output wire [7:0] hif8_res  // [1 bit sign, 2-4 bit (dot), 0-4 bit (exponent), 1-3 bit (mantissa) ]
 );
+
 
               
 wire [9:0] fp_in;          
-wire hif8_in_iszero;
+
 
 
 wire [9:0] fp_res;
@@ -13,7 +14,7 @@ wire [9:0] fp_res;
 HiFloat8_to_FP_converter hif8_to_fp_converter(
     .hif8_in(hif8_in),                  // In: HiFloat8 (8 bit)                               
     .fp_out(fp_in),                     // Out: FP [S (1 bit), Exp_2scomp (6 bit), M (3 bit)] 
-    .zero_flag_out(hif8_in_iszero)     // Flag zero                                          
+    .zero_flag_out()                    // Flag zero                                          
 );
 /*==============================*/
 
@@ -21,7 +22,7 @@ wire [5:0] exp_in = fp_in[8:3];
 wire [2:0] mant_in = fp_in[2:0];
 
 
-// Extension of the mantissa: 1.xxx. (1bit integer part (IP), 3 bits fractional part (FP))
+// Extension of the mantissa: 1.xxx. (1bit Integer Part (IP), 3 bits Fractional Part (FP))
 wire [3:0] full_mant_in = {1'b1, mant_in};
 
 // squaring fp_in. Number of bits needed for storing the result is 2*IP + 2*FP =2*1 + 2*3 = 8bits
@@ -36,7 +37,7 @@ wire [2:0] mant_res = mant_overflow ? full_mant_in_squared[6:4] : full_mant_in_s
 // exp_in is in the range [-22, +15]. If:
 // exp_in = -22 -> exp_in*2 = -44. Number of bits needed for rapresent -44 is 7bits in 2'scomplement.
 // exp_in = 15  -> exp_in*2 = 30 . Number of bits needed for rapresent 30 is 5bits.
-// We take the max(7bits, 5bits) = 7bits. NB this is the 'WORounding the mantissa' case.
+// We take the max(7bits, 5bits) = 7bits. 
 
 wire [6:0] exp_res_tmp = {exp_in, mant_overflow};
 

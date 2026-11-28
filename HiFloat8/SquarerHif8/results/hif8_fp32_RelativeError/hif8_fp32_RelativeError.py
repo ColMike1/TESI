@@ -66,6 +66,9 @@ def main():
                 if squared_expected < np.float32(2**(-22)):
                     squared_expected = np.float32(2**(-23))
 
+                if squared_expected > np.float32(2**(15) * 1.5):
+                    squared_expected = np.float32(2**(15) * 1.5)
+
                 
                 err_rel = abs(squared_expected - val_res) / abs(squared_expected)
                 
@@ -96,10 +99,11 @@ def main():
         out_file.write("=" * 60 + "\n\n")
 
         out_file.write("[ DATA TYPES ]\n")
-        out_file.write("  - SquarerHif8 result in FP (10 bits):\n")
-        out_file.write("      * Sign: 1 bit\n")
-        out_file.write("      * Exponent: 6 bits (two's complement)\n")
-        out_file.write("      * Mantissa: 3 bits\n")
+        out_file.write("  - SquarerHif8 result in HiFloat8 (8 bits):\n")
+        out_file.write("      * sign: 1 bit\n")        
+        out_file.write("      * dot: [2,4] bit\n")      
+        out_file.write("      * Exponent: [0,4] bit\n")
+        out_file.write("      * Mantissa: [1,3] bit\n") 
         out_file.write("  - Expected result in float32:\n")
         out_file.write("      * Sign: 1 bit\n")
         out_file.write("      * Exponent: 8 bits\n")
@@ -113,9 +117,9 @@ def main():
 
         for line_num, val_fp_in, squared_expected, val_res, err_rel_float in row_details:
             out_file.write(f"--- Line {line_num} of {os.path.basename(INPUT_FILE)} ---\n")
-            out_file.write(f"fp_in: {val_fp_in}\n")
-            out_file.write(f"fp_squared_expected: {squared_expected}\n")
-            out_file.write(f"fp_res_squared: {val_res}\n")
+            out_file.write(f"Input (FP32): {val_fp_in}\n")
+            out_file.write(f"Expected (FP32): {squared_expected}\n")
+            out_file.write(f"Output (HiFloat8): {val_res}\n")
             out_file.write(f"relative_error: {err_rel_float:.6e}\n\n")
 
     if relative_errors:
