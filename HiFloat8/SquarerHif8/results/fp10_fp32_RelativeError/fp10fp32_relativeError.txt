@@ -1,0 +1,1555 @@
+============================================================
+   FORMAT COMPARISON ANALYSIS (FP10 vs FLOAT32)
+============================================================
+
+[ DATA TYPES ]
+  - SquarerHif8 result in FP (10 bits):
+      * Sign: 1 bit
+      * Exponent: 6 bits (two's complement)
+      * Mantissa: 3 bits
+  - Expected result in float32:
+      * Sign: 1 bit
+      * Exponent: 8 bits
+      * Mantissa: 23 bits
+------------------------------------------------------------
+
+MAXIMUM RELATIVE ERROR: 5.325444e-02 (Line 14)
+MEAN RELATIVE ERROR:    1.136161e-02
+------------------------------------------------------------
+
+--- Line 1 of squared_results.txt ---
+fp_in: 1.1920928955078125e-07
+fp_squared_expected: 2.3283064365386963e-10
+fp_res_squared: 2.3283064365386963e-10
+relative_error: 0.000000e+00
+
+--- Line 2 of squared_results.txt ---
+fp_in: 2.384185791015625e-07
+fp_squared_expected: 2.3283064365386963e-10
+fp_res_squared: 2.3283064365386963e-10
+relative_error: 0.000000e+00
+
+--- Line 3 of squared_results.txt ---
+fp_in: 4.76837158203125e-07
+fp_squared_expected: 2.3283064365386963e-10
+fp_res_squared: 2.3283064365386963e-10
+relative_error: 0.000000e+00
+
+--- Line 4 of squared_results.txt ---
+fp_in: 9.5367431640625e-07
+fp_squared_expected: 2.3283064365386963e-10
+fp_res_squared: 2.3283064365386963e-10
+relative_error: 0.000000e+00
+
+--- Line 5 of squared_results.txt ---
+fp_in: 1.9073486328125e-06
+fp_squared_expected: 2.3283064365386963e-10
+fp_res_squared: 2.3283064365386963e-10
+relative_error: 0.000000e+00
+
+--- Line 6 of squared_results.txt ---
+fp_in: 3.814697265625e-06
+fp_squared_expected: 2.3283064365386963e-10
+fp_res_squared: 2.3283064365386963e-10
+relative_error: 0.000000e+00
+
+--- Line 7 of squared_results.txt ---
+fp_in: 7.62939453125e-06
+fp_squared_expected: 2.3283064365386963e-10
+fp_res_squared: 2.3283064365386963e-10
+relative_error: 0.000000e+00
+
+--- Line 8 of squared_results.txt ---
+fp_in: 1.52587890625e-05
+fp_squared_expected: 2.3283064365386963e-10
+fp_res_squared: 2.3283064365386963e-10
+relative_error: 0.000000e+00
+
+--- Line 9 of squared_results.txt ---
+fp_in: 1.0
+fp_squared_expected: 1.0
+fp_res_squared: 1.0
+relative_error: 0.000000e+00
+
+--- Line 10 of squared_results.txt ---
+fp_in: 1.125
+fp_squared_expected: 1.265625
+fp_res_squared: 1.25
+relative_error: 1.234568e-02
+
+--- Line 11 of squared_results.txt ---
+fp_in: 1.25
+fp_squared_expected: 1.5625
+fp_res_squared: 1.5
+relative_error: 4.000000e-02
+
+--- Line 12 of squared_results.txt ---
+fp_in: 1.375
+fp_squared_expected: 1.890625
+fp_res_squared: 1.875
+relative_error: 8.264462e-03
+
+--- Line 13 of squared_results.txt ---
+fp_in: 1.5
+fp_squared_expected: 2.25
+fp_res_squared: 2.25
+relative_error: 0.000000e+00
+
+--- Line 14 of squared_results.txt ---
+fp_in: 1.625
+fp_squared_expected: 2.640625
+fp_res_squared: 2.5
+relative_error: 5.325444e-02
+
+--- Line 15 of squared_results.txt ---
+fp_in: 1.75
+fp_squared_expected: 3.0625
+fp_res_squared: 3.0
+relative_error: 2.040816e-02
+
+--- Line 16 of squared_results.txt ---
+fp_in: 1.875
+fp_squared_expected: 3.515625
+fp_res_squared: 3.5
+relative_error: 4.444445e-03
+
+--- Line 17 of squared_results.txt ---
+fp_in: 2.0
+fp_squared_expected: 4.0
+fp_res_squared: 4.0
+relative_error: 0.000000e+00
+
+--- Line 18 of squared_results.txt ---
+fp_in: 2.25
+fp_squared_expected: 5.0625
+fp_res_squared: 5.0
+relative_error: 1.234568e-02
+
+--- Line 19 of squared_results.txt ---
+fp_in: 2.5
+fp_squared_expected: 6.25
+fp_res_squared: 6.0
+relative_error: 4.000000e-02
+
+--- Line 20 of squared_results.txt ---
+fp_in: 2.75
+fp_squared_expected: 7.5625
+fp_res_squared: 7.5
+relative_error: 8.264462e-03
+
+--- Line 21 of squared_results.txt ---
+fp_in: 3.0
+fp_squared_expected: 9.0
+fp_res_squared: 9.0
+relative_error: 0.000000e+00
+
+--- Line 22 of squared_results.txt ---
+fp_in: 3.25
+fp_squared_expected: 10.5625
+fp_res_squared: 10.0
+relative_error: 5.325444e-02
+
+--- Line 23 of squared_results.txt ---
+fp_in: 3.5
+fp_squared_expected: 12.25
+fp_res_squared: 12.0
+relative_error: 2.040816e-02
+
+--- Line 24 of squared_results.txt ---
+fp_in: 3.75
+fp_squared_expected: 14.0625
+fp_res_squared: 14.0
+relative_error: 4.444445e-03
+
+--- Line 25 of squared_results.txt ---
+fp_in: 0.5
+fp_squared_expected: 0.25
+fp_res_squared: 0.25
+relative_error: 0.000000e+00
+
+--- Line 26 of squared_results.txt ---
+fp_in: 0.5625
+fp_squared_expected: 0.31640625
+fp_res_squared: 0.3125
+relative_error: 1.234568e-02
+
+--- Line 27 of squared_results.txt ---
+fp_in: 0.625
+fp_squared_expected: 0.390625
+fp_res_squared: 0.375
+relative_error: 4.000000e-02
+
+--- Line 28 of squared_results.txt ---
+fp_in: 0.6875
+fp_squared_expected: 0.47265625
+fp_res_squared: 0.46875
+relative_error: 8.264462e-03
+
+--- Line 29 of squared_results.txt ---
+fp_in: 0.75
+fp_squared_expected: 0.5625
+fp_res_squared: 0.5625
+relative_error: 0.000000e+00
+
+--- Line 30 of squared_results.txt ---
+fp_in: 0.8125
+fp_squared_expected: 0.66015625
+fp_res_squared: 0.625
+relative_error: 5.325444e-02
+
+--- Line 31 of squared_results.txt ---
+fp_in: 0.875
+fp_squared_expected: 0.765625
+fp_res_squared: 0.75
+relative_error: 2.040816e-02
+
+--- Line 32 of squared_results.txt ---
+fp_in: 0.9375
+fp_squared_expected: 0.87890625
+fp_res_squared: 0.875
+relative_error: 4.444445e-03
+
+--- Line 33 of squared_results.txt ---
+fp_in: 4.0
+fp_squared_expected: 16.0
+fp_res_squared: 16.0
+relative_error: 0.000000e+00
+
+--- Line 34 of squared_results.txt ---
+fp_in: 4.5
+fp_squared_expected: 20.25
+fp_res_squared: 20.0
+relative_error: 1.234568e-02
+
+--- Line 35 of squared_results.txt ---
+fp_in: 5.0
+fp_squared_expected: 25.0
+fp_res_squared: 24.0
+relative_error: 4.000000e-02
+
+--- Line 36 of squared_results.txt ---
+fp_in: 5.5
+fp_squared_expected: 30.25
+fp_res_squared: 30.0
+relative_error: 8.264462e-03
+
+--- Line 37 of squared_results.txt ---
+fp_in: 6.0
+fp_squared_expected: 36.0
+fp_res_squared: 36.0
+relative_error: 0.000000e+00
+
+--- Line 38 of squared_results.txt ---
+fp_in: 6.5
+fp_squared_expected: 42.25
+fp_res_squared: 40.0
+relative_error: 5.325444e-02
+
+--- Line 39 of squared_results.txt ---
+fp_in: 7.0
+fp_squared_expected: 49.0
+fp_res_squared: 48.0
+relative_error: 2.040816e-02
+
+--- Line 40 of squared_results.txt ---
+fp_in: 7.5
+fp_squared_expected: 56.25
+fp_res_squared: 56.0
+relative_error: 4.444445e-03
+
+--- Line 41 of squared_results.txt ---
+fp_in: 8.0
+fp_squared_expected: 64.0
+fp_res_squared: 64.0
+relative_error: 0.000000e+00
+
+--- Line 42 of squared_results.txt ---
+fp_in: 9.0
+fp_squared_expected: 81.0
+fp_res_squared: 80.0
+relative_error: 1.234568e-02
+
+--- Line 43 of squared_results.txt ---
+fp_in: 10.0
+fp_squared_expected: 100.0
+fp_res_squared: 96.0
+relative_error: 4.000000e-02
+
+--- Line 44 of squared_results.txt ---
+fp_in: 11.0
+fp_squared_expected: 121.0
+fp_res_squared: 120.0
+relative_error: 8.264462e-03
+
+--- Line 45 of squared_results.txt ---
+fp_in: 12.0
+fp_squared_expected: 144.0
+fp_res_squared: 144.0
+relative_error: 0.000000e+00
+
+--- Line 46 of squared_results.txt ---
+fp_in: 13.0
+fp_squared_expected: 169.0
+fp_res_squared: 160.0
+relative_error: 5.325444e-02
+
+--- Line 47 of squared_results.txt ---
+fp_in: 14.0
+fp_squared_expected: 196.0
+fp_res_squared: 192.0
+relative_error: 2.040816e-02
+
+--- Line 48 of squared_results.txt ---
+fp_in: 15.0
+fp_squared_expected: 225.0
+fp_res_squared: 224.0
+relative_error: 4.444445e-03
+
+--- Line 49 of squared_results.txt ---
+fp_in: 0.25
+fp_squared_expected: 0.0625
+fp_res_squared: 0.0625
+relative_error: 0.000000e+00
+
+--- Line 50 of squared_results.txt ---
+fp_in: 0.28125
+fp_squared_expected: 0.0791015625
+fp_res_squared: 0.078125
+relative_error: 1.234568e-02
+
+--- Line 51 of squared_results.txt ---
+fp_in: 0.3125
+fp_squared_expected: 0.09765625
+fp_res_squared: 0.09375
+relative_error: 4.000000e-02
+
+--- Line 52 of squared_results.txt ---
+fp_in: 0.34375
+fp_squared_expected: 0.1181640625
+fp_res_squared: 0.1171875
+relative_error: 8.264462e-03
+
+--- Line 53 of squared_results.txt ---
+fp_in: 0.375
+fp_squared_expected: 0.140625
+fp_res_squared: 0.140625
+relative_error: 0.000000e+00
+
+--- Line 54 of squared_results.txt ---
+fp_in: 0.40625
+fp_squared_expected: 0.1650390625
+fp_res_squared: 0.15625
+relative_error: 5.325444e-02
+
+--- Line 55 of squared_results.txt ---
+fp_in: 0.4375
+fp_squared_expected: 0.19140625
+fp_res_squared: 0.1875
+relative_error: 2.040816e-02
+
+--- Line 56 of squared_results.txt ---
+fp_in: 0.46875
+fp_squared_expected: 0.2197265625
+fp_res_squared: 0.21875
+relative_error: 4.444445e-03
+
+--- Line 57 of squared_results.txt ---
+fp_in: 0.125
+fp_squared_expected: 0.015625
+fp_res_squared: 0.015625
+relative_error: 0.000000e+00
+
+--- Line 58 of squared_results.txt ---
+fp_in: 0.140625
+fp_squared_expected: 0.019775390625
+fp_res_squared: 0.01953125
+relative_error: 1.234568e-02
+
+--- Line 59 of squared_results.txt ---
+fp_in: 0.15625
+fp_squared_expected: 0.0244140625
+fp_res_squared: 0.0234375
+relative_error: 4.000000e-02
+
+--- Line 60 of squared_results.txt ---
+fp_in: 0.171875
+fp_squared_expected: 0.029541015625
+fp_res_squared: 0.029296875
+relative_error: 8.264462e-03
+
+--- Line 61 of squared_results.txt ---
+fp_in: 0.1875
+fp_squared_expected: 0.03515625
+fp_res_squared: 0.03515625
+relative_error: 0.000000e+00
+
+--- Line 62 of squared_results.txt ---
+fp_in: 0.203125
+fp_squared_expected: 0.041259765625
+fp_res_squared: 0.0390625
+relative_error: 5.325444e-02
+
+--- Line 63 of squared_results.txt ---
+fp_in: 0.21875
+fp_squared_expected: 0.0478515625
+fp_res_squared: 0.046875
+relative_error: 2.040816e-02
+
+--- Line 64 of squared_results.txt ---
+fp_in: 0.234375
+fp_squared_expected: 0.054931640625
+fp_res_squared: 0.0546875
+relative_error: 4.444445e-03
+
+--- Line 65 of squared_results.txt ---
+fp_in: 16.0
+fp_squared_expected: 256.0
+fp_res_squared: 256.0
+relative_error: 0.000000e+00
+
+--- Line 66 of squared_results.txt ---
+fp_in: 20.0
+fp_squared_expected: 400.0
+fp_res_squared: 384.0
+relative_error: 4.000000e-02
+
+--- Line 67 of squared_results.txt ---
+fp_in: 24.0
+fp_squared_expected: 576.0
+fp_res_squared: 576.0
+relative_error: 0.000000e+00
+
+--- Line 68 of squared_results.txt ---
+fp_in: 28.0
+fp_squared_expected: 784.0
+fp_res_squared: 768.0
+relative_error: 2.040816e-02
+
+--- Line 69 of squared_results.txt ---
+fp_in: 32.0
+fp_squared_expected: 1024.0
+fp_res_squared: 1024.0
+relative_error: 0.000000e+00
+
+--- Line 70 of squared_results.txt ---
+fp_in: 40.0
+fp_squared_expected: 1600.0
+fp_res_squared: 1536.0
+relative_error: 4.000000e-02
+
+--- Line 71 of squared_results.txt ---
+fp_in: 48.0
+fp_squared_expected: 2304.0
+fp_res_squared: 2304.0
+relative_error: 0.000000e+00
+
+--- Line 72 of squared_results.txt ---
+fp_in: 56.0
+fp_squared_expected: 3136.0
+fp_res_squared: 3072.0
+relative_error: 2.040816e-02
+
+--- Line 73 of squared_results.txt ---
+fp_in: 64.0
+fp_squared_expected: 4096.0
+fp_res_squared: 4096.0
+relative_error: 0.000000e+00
+
+--- Line 74 of squared_results.txt ---
+fp_in: 80.0
+fp_squared_expected: 6400.0
+fp_res_squared: 6144.0
+relative_error: 4.000000e-02
+
+--- Line 75 of squared_results.txt ---
+fp_in: 96.0
+fp_squared_expected: 9216.0
+fp_res_squared: 9216.0
+relative_error: 0.000000e+00
+
+--- Line 76 of squared_results.txt ---
+fp_in: 112.0
+fp_squared_expected: 12544.0
+fp_res_squared: 12288.0
+relative_error: 2.040816e-02
+
+--- Line 77 of squared_results.txt ---
+fp_in: 128.0
+fp_squared_expected: 16384.0
+fp_res_squared: 16384.0
+relative_error: 0.000000e+00
+
+--- Line 78 of squared_results.txt ---
+fp_in: 160.0
+fp_squared_expected: 25600.0
+fp_res_squared: 24576.0
+relative_error: 4.000000e-02
+
+--- Line 79 of squared_results.txt ---
+fp_in: 192.0
+fp_squared_expected: 36864.0
+fp_res_squared: 36864.0
+relative_error: 0.000000e+00
+
+--- Line 80 of squared_results.txt ---
+fp_in: 224.0
+fp_squared_expected: 50176.0
+fp_res_squared: 49152.0
+relative_error: 2.040816e-02
+
+--- Line 81 of squared_results.txt ---
+fp_in: 0.0625
+fp_squared_expected: 0.00390625
+fp_res_squared: 0.00390625
+relative_error: 0.000000e+00
+
+--- Line 82 of squared_results.txt ---
+fp_in: 0.078125
+fp_squared_expected: 0.006103515625
+fp_res_squared: 0.005859375
+relative_error: 4.000000e-02
+
+--- Line 83 of squared_results.txt ---
+fp_in: 0.09375
+fp_squared_expected: 0.0087890625
+fp_res_squared: 0.0087890625
+relative_error: 0.000000e+00
+
+--- Line 84 of squared_results.txt ---
+fp_in: 0.109375
+fp_squared_expected: 0.011962890625
+fp_res_squared: 0.01171875
+relative_error: 2.040816e-02
+
+--- Line 85 of squared_results.txt ---
+fp_in: 0.03125
+fp_squared_expected: 0.0009765625
+fp_res_squared: 0.0009765625
+relative_error: 0.000000e+00
+
+--- Line 86 of squared_results.txt ---
+fp_in: 0.0390625
+fp_squared_expected: 0.00152587890625
+fp_res_squared: 0.00146484375
+relative_error: 4.000000e-02
+
+--- Line 87 of squared_results.txt ---
+fp_in: 0.046875
+fp_squared_expected: 0.002197265625
+fp_res_squared: 0.002197265625
+relative_error: 0.000000e+00
+
+--- Line 88 of squared_results.txt ---
+fp_in: 0.0546875
+fp_squared_expected: 0.00299072265625
+fp_res_squared: 0.0029296875
+relative_error: 2.040816e-02
+
+--- Line 89 of squared_results.txt ---
+fp_in: 0.015625
+fp_squared_expected: 0.000244140625
+fp_res_squared: 0.000244140625
+relative_error: 0.000000e+00
+
+--- Line 90 of squared_results.txt ---
+fp_in: 0.01953125
+fp_squared_expected: 0.0003814697265625
+fp_res_squared: 0.0003662109375
+relative_error: 4.000000e-02
+
+--- Line 91 of squared_results.txt ---
+fp_in: 0.0234375
+fp_squared_expected: 0.00054931640625
+fp_res_squared: 0.00054931640625
+relative_error: 0.000000e+00
+
+--- Line 92 of squared_results.txt ---
+fp_in: 0.02734375
+fp_squared_expected: 0.0007476806640625
+fp_res_squared: 0.000732421875
+relative_error: 2.040816e-02
+
+--- Line 93 of squared_results.txt ---
+fp_in: 0.0078125
+fp_squared_expected: 6.103515625e-05
+fp_res_squared: 6.103515625e-05
+relative_error: 0.000000e+00
+
+--- Line 94 of squared_results.txt ---
+fp_in: 0.009765625
+fp_squared_expected: 9.5367431640625e-05
+fp_res_squared: 9.1552734375e-05
+relative_error: 4.000000e-02
+
+--- Line 95 of squared_results.txt ---
+fp_in: 0.01171875
+fp_squared_expected: 0.0001373291015625
+fp_res_squared: 0.0001373291015625
+relative_error: 0.000000e+00
+
+--- Line 96 of squared_results.txt ---
+fp_in: 0.013671875
+fp_squared_expected: 0.000186920166015625
+fp_res_squared: 0.00018310546875
+relative_error: 2.040816e-02
+
+--- Line 97 of squared_results.txt ---
+fp_in: 256.0
+fp_squared_expected: 65536.0
+fp_res_squared: 65536.0
+relative_error: 0.000000e+00
+
+--- Line 98 of squared_results.txt ---
+fp_in: 384.0
+fp_squared_expected: 147456.0
+fp_res_squared: 147456.0
+relative_error: 0.000000e+00
+
+--- Line 99 of squared_results.txt ---
+fp_in: 512.0
+fp_squared_expected: 262144.0
+fp_res_squared: 262144.0
+relative_error: 0.000000e+00
+
+--- Line 100 of squared_results.txt ---
+fp_in: 768.0
+fp_squared_expected: 589824.0
+fp_res_squared: 589824.0
+relative_error: 0.000000e+00
+
+--- Line 101 of squared_results.txt ---
+fp_in: 1024.0
+fp_squared_expected: 1048576.0
+fp_res_squared: 1048576.0
+relative_error: 0.000000e+00
+
+--- Line 102 of squared_results.txt ---
+fp_in: 1536.0
+fp_squared_expected: 2359296.0
+fp_res_squared: 2359296.0
+relative_error: 0.000000e+00
+
+--- Line 103 of squared_results.txt ---
+fp_in: 2048.0
+fp_squared_expected: 4194304.0
+fp_res_squared: 4194304.0
+relative_error: 0.000000e+00
+
+--- Line 104 of squared_results.txt ---
+fp_in: 3072.0
+fp_squared_expected: 9437184.0
+fp_res_squared: 9437184.0
+relative_error: 0.000000e+00
+
+--- Line 105 of squared_results.txt ---
+fp_in: 4096.0
+fp_squared_expected: 16777216.0
+fp_res_squared: 16777216.0
+relative_error: 0.000000e+00
+
+--- Line 106 of squared_results.txt ---
+fp_in: 6144.0
+fp_squared_expected: 37748736.0
+fp_res_squared: 37748736.0
+relative_error: 0.000000e+00
+
+--- Line 107 of squared_results.txt ---
+fp_in: 8192.0
+fp_squared_expected: 67108864.0
+fp_res_squared: 67108864.0
+relative_error: 0.000000e+00
+
+--- Line 108 of squared_results.txt ---
+fp_in: 12288.0
+fp_squared_expected: 150994944.0
+fp_res_squared: 150994944.0
+relative_error: 0.000000e+00
+
+--- Line 109 of squared_results.txt ---
+fp_in: 16384.0
+fp_squared_expected: 268435456.0
+fp_res_squared: 268435456.0
+relative_error: 0.000000e+00
+
+--- Line 110 of squared_results.txt ---
+fp_in: 24576.0
+fp_squared_expected: 603979776.0
+fp_res_squared: 603979776.0
+relative_error: 0.000000e+00
+
+--- Line 111 of squared_results.txt ---
+fp_in: 32768.0
+fp_squared_expected: 1073741824.0
+fp_res_squared: 1073741824.0
+relative_error: 0.000000e+00
+
+--- Line 112 of squared_results.txt ---
+fp_in: 49152.0
+fp_squared_expected: 2415919104.0
+fp_res_squared: 2415919104.0
+relative_error: 0.000000e+00
+
+--- Line 113 of squared_results.txt ---
+fp_in: 0.00390625
+fp_squared_expected: 1.52587890625e-05
+fp_res_squared: 1.52587890625e-05
+relative_error: 0.000000e+00
+
+--- Line 114 of squared_results.txt ---
+fp_in: 0.005859375
+fp_squared_expected: 3.4332275390625e-05
+fp_res_squared: 3.4332275390625e-05
+relative_error: 0.000000e+00
+
+--- Line 115 of squared_results.txt ---
+fp_in: 0.001953125
+fp_squared_expected: 3.814697265625e-06
+fp_res_squared: 3.814697265625e-06
+relative_error: 0.000000e+00
+
+--- Line 116 of squared_results.txt ---
+fp_in: 0.0029296875
+fp_squared_expected: 8.58306884765625e-06
+fp_res_squared: 8.58306884765625e-06
+relative_error: 0.000000e+00
+
+--- Line 117 of squared_results.txt ---
+fp_in: 0.0009765625
+fp_squared_expected: 9.5367431640625e-07
+fp_res_squared: 9.5367431640625e-07
+relative_error: 0.000000e+00
+
+--- Line 118 of squared_results.txt ---
+fp_in: 0.00146484375
+fp_squared_expected: 2.1457672119140625e-06
+fp_res_squared: 2.1457672119140625e-06
+relative_error: 0.000000e+00
+
+--- Line 119 of squared_results.txt ---
+fp_in: 0.00048828125
+fp_squared_expected: 2.384185791015625e-07
+fp_res_squared: 2.384185791015625e-07
+relative_error: 0.000000e+00
+
+--- Line 120 of squared_results.txt ---
+fp_in: 0.000732421875
+fp_squared_expected: 5.364418029785156e-07
+fp_res_squared: 5.364418029785156e-07
+relative_error: 0.000000e+00
+
+--- Line 121 of squared_results.txt ---
+fp_in: 0.000244140625
+fp_squared_expected: 5.960464477539063e-08
+fp_res_squared: 5.960464477539063e-08
+relative_error: 0.000000e+00
+
+--- Line 122 of squared_results.txt ---
+fp_in: 0.0003662109375
+fp_squared_expected: 1.341104507446289e-07
+fp_res_squared: 1.341104507446289e-07
+relative_error: 0.000000e+00
+
+--- Line 123 of squared_results.txt ---
+fp_in: 0.0001220703125
+fp_squared_expected: 1.4901161193847656e-08
+fp_res_squared: 1.4901161193847656e-08
+relative_error: 0.000000e+00
+
+--- Line 124 of squared_results.txt ---
+fp_in: 0.00018310546875
+fp_squared_expected: 3.3527612686157227e-08
+fp_res_squared: 3.3527612686157227e-08
+relative_error: 0.000000e+00
+
+--- Line 125 of squared_results.txt ---
+fp_in: 6.103515625e-05
+fp_squared_expected: 3.725290298461914e-09
+fp_res_squared: 3.725290298461914e-09
+relative_error: 0.000000e+00
+
+--- Line 126 of squared_results.txt ---
+fp_in: 9.1552734375e-05
+fp_squared_expected: 8.381903171539307e-09
+fp_res_squared: 8.381903171539307e-09
+relative_error: 0.000000e+00
+
+--- Line 127 of squared_results.txt ---
+fp_in: 3.0517578125e-05
+fp_squared_expected: 9.313225746154785e-10
+fp_res_squared: 9.313225746154785e-10
+relative_error: 0.000000e+00
+
+--- Line 128 of squared_results.txt ---
+fp_in: 4.57763671875e-05
+fp_squared_expected: 2.0954757928848267e-09
+fp_res_squared: 2.0954757928848267e-09
+relative_error: 0.000000e+00
+
+--- Line 129 of squared_results.txt ---
+fp_in: -1.1920928955078125e-07
+fp_squared_expected: 2.3283064365386963e-10
+fp_res_squared: 2.3283064365386963e-10
+relative_error: 0.000000e+00
+
+--- Line 130 of squared_results.txt ---
+fp_in: -2.384185791015625e-07
+fp_squared_expected: 2.3283064365386963e-10
+fp_res_squared: 2.3283064365386963e-10
+relative_error: 0.000000e+00
+
+--- Line 131 of squared_results.txt ---
+fp_in: -4.76837158203125e-07
+fp_squared_expected: 2.3283064365386963e-10
+fp_res_squared: 2.3283064365386963e-10
+relative_error: 0.000000e+00
+
+--- Line 132 of squared_results.txt ---
+fp_in: -9.5367431640625e-07
+fp_squared_expected: 2.3283064365386963e-10
+fp_res_squared: 2.3283064365386963e-10
+relative_error: 0.000000e+00
+
+--- Line 133 of squared_results.txt ---
+fp_in: -1.9073486328125e-06
+fp_squared_expected: 2.3283064365386963e-10
+fp_res_squared: 2.3283064365386963e-10
+relative_error: 0.000000e+00
+
+--- Line 134 of squared_results.txt ---
+fp_in: -3.814697265625e-06
+fp_squared_expected: 2.3283064365386963e-10
+fp_res_squared: 2.3283064365386963e-10
+relative_error: 0.000000e+00
+
+--- Line 135 of squared_results.txt ---
+fp_in: -7.62939453125e-06
+fp_squared_expected: 2.3283064365386963e-10
+fp_res_squared: 2.3283064365386963e-10
+relative_error: 0.000000e+00
+
+--- Line 136 of squared_results.txt ---
+fp_in: -1.52587890625e-05
+fp_squared_expected: 2.3283064365386963e-10
+fp_res_squared: 2.3283064365386963e-10
+relative_error: 0.000000e+00
+
+--- Line 137 of squared_results.txt ---
+fp_in: -1.0
+fp_squared_expected: 1.0
+fp_res_squared: 1.0
+relative_error: 0.000000e+00
+
+--- Line 138 of squared_results.txt ---
+fp_in: -1.125
+fp_squared_expected: 1.265625
+fp_res_squared: 1.25
+relative_error: 1.234568e-02
+
+--- Line 139 of squared_results.txt ---
+fp_in: -1.25
+fp_squared_expected: 1.5625
+fp_res_squared: 1.5
+relative_error: 4.000000e-02
+
+--- Line 140 of squared_results.txt ---
+fp_in: -1.375
+fp_squared_expected: 1.890625
+fp_res_squared: 1.875
+relative_error: 8.264462e-03
+
+--- Line 141 of squared_results.txt ---
+fp_in: -1.5
+fp_squared_expected: 2.25
+fp_res_squared: 2.25
+relative_error: 0.000000e+00
+
+--- Line 142 of squared_results.txt ---
+fp_in: -1.625
+fp_squared_expected: 2.640625
+fp_res_squared: 2.5
+relative_error: 5.325444e-02
+
+--- Line 143 of squared_results.txt ---
+fp_in: -1.75
+fp_squared_expected: 3.0625
+fp_res_squared: 3.0
+relative_error: 2.040816e-02
+
+--- Line 144 of squared_results.txt ---
+fp_in: -1.875
+fp_squared_expected: 3.515625
+fp_res_squared: 3.5
+relative_error: 4.444445e-03
+
+--- Line 145 of squared_results.txt ---
+fp_in: -2.0
+fp_squared_expected: 4.0
+fp_res_squared: 4.0
+relative_error: 0.000000e+00
+
+--- Line 146 of squared_results.txt ---
+fp_in: -2.25
+fp_squared_expected: 5.0625
+fp_res_squared: 5.0
+relative_error: 1.234568e-02
+
+--- Line 147 of squared_results.txt ---
+fp_in: -2.5
+fp_squared_expected: 6.25
+fp_res_squared: 6.0
+relative_error: 4.000000e-02
+
+--- Line 148 of squared_results.txt ---
+fp_in: -2.75
+fp_squared_expected: 7.5625
+fp_res_squared: 7.5
+relative_error: 8.264462e-03
+
+--- Line 149 of squared_results.txt ---
+fp_in: -3.0
+fp_squared_expected: 9.0
+fp_res_squared: 9.0
+relative_error: 0.000000e+00
+
+--- Line 150 of squared_results.txt ---
+fp_in: -3.25
+fp_squared_expected: 10.5625
+fp_res_squared: 10.0
+relative_error: 5.325444e-02
+
+--- Line 151 of squared_results.txt ---
+fp_in: -3.5
+fp_squared_expected: 12.25
+fp_res_squared: 12.0
+relative_error: 2.040816e-02
+
+--- Line 152 of squared_results.txt ---
+fp_in: -3.75
+fp_squared_expected: 14.0625
+fp_res_squared: 14.0
+relative_error: 4.444445e-03
+
+--- Line 153 of squared_results.txt ---
+fp_in: -0.5
+fp_squared_expected: 0.25
+fp_res_squared: 0.25
+relative_error: 0.000000e+00
+
+--- Line 154 of squared_results.txt ---
+fp_in: -0.5625
+fp_squared_expected: 0.31640625
+fp_res_squared: 0.3125
+relative_error: 1.234568e-02
+
+--- Line 155 of squared_results.txt ---
+fp_in: -0.625
+fp_squared_expected: 0.390625
+fp_res_squared: 0.375
+relative_error: 4.000000e-02
+
+--- Line 156 of squared_results.txt ---
+fp_in: -0.6875
+fp_squared_expected: 0.47265625
+fp_res_squared: 0.46875
+relative_error: 8.264462e-03
+
+--- Line 157 of squared_results.txt ---
+fp_in: -0.75
+fp_squared_expected: 0.5625
+fp_res_squared: 0.5625
+relative_error: 0.000000e+00
+
+--- Line 158 of squared_results.txt ---
+fp_in: -0.8125
+fp_squared_expected: 0.66015625
+fp_res_squared: 0.625
+relative_error: 5.325444e-02
+
+--- Line 159 of squared_results.txt ---
+fp_in: -0.875
+fp_squared_expected: 0.765625
+fp_res_squared: 0.75
+relative_error: 2.040816e-02
+
+--- Line 160 of squared_results.txt ---
+fp_in: -0.9375
+fp_squared_expected: 0.87890625
+fp_res_squared: 0.875
+relative_error: 4.444445e-03
+
+--- Line 161 of squared_results.txt ---
+fp_in: -4.0
+fp_squared_expected: 16.0
+fp_res_squared: 16.0
+relative_error: 0.000000e+00
+
+--- Line 162 of squared_results.txt ---
+fp_in: -4.5
+fp_squared_expected: 20.25
+fp_res_squared: 20.0
+relative_error: 1.234568e-02
+
+--- Line 163 of squared_results.txt ---
+fp_in: -5.0
+fp_squared_expected: 25.0
+fp_res_squared: 24.0
+relative_error: 4.000000e-02
+
+--- Line 164 of squared_results.txt ---
+fp_in: -5.5
+fp_squared_expected: 30.25
+fp_res_squared: 30.0
+relative_error: 8.264462e-03
+
+--- Line 165 of squared_results.txt ---
+fp_in: -6.0
+fp_squared_expected: 36.0
+fp_res_squared: 36.0
+relative_error: 0.000000e+00
+
+--- Line 166 of squared_results.txt ---
+fp_in: -6.5
+fp_squared_expected: 42.25
+fp_res_squared: 40.0
+relative_error: 5.325444e-02
+
+--- Line 167 of squared_results.txt ---
+fp_in: -7.0
+fp_squared_expected: 49.0
+fp_res_squared: 48.0
+relative_error: 2.040816e-02
+
+--- Line 168 of squared_results.txt ---
+fp_in: -7.5
+fp_squared_expected: 56.25
+fp_res_squared: 56.0
+relative_error: 4.444445e-03
+
+--- Line 169 of squared_results.txt ---
+fp_in: -8.0
+fp_squared_expected: 64.0
+fp_res_squared: 64.0
+relative_error: 0.000000e+00
+
+--- Line 170 of squared_results.txt ---
+fp_in: -9.0
+fp_squared_expected: 81.0
+fp_res_squared: 80.0
+relative_error: 1.234568e-02
+
+--- Line 171 of squared_results.txt ---
+fp_in: -10.0
+fp_squared_expected: 100.0
+fp_res_squared: 96.0
+relative_error: 4.000000e-02
+
+--- Line 172 of squared_results.txt ---
+fp_in: -11.0
+fp_squared_expected: 121.0
+fp_res_squared: 120.0
+relative_error: 8.264462e-03
+
+--- Line 173 of squared_results.txt ---
+fp_in: -12.0
+fp_squared_expected: 144.0
+fp_res_squared: 144.0
+relative_error: 0.000000e+00
+
+--- Line 174 of squared_results.txt ---
+fp_in: -13.0
+fp_squared_expected: 169.0
+fp_res_squared: 160.0
+relative_error: 5.325444e-02
+
+--- Line 175 of squared_results.txt ---
+fp_in: -14.0
+fp_squared_expected: 196.0
+fp_res_squared: 192.0
+relative_error: 2.040816e-02
+
+--- Line 176 of squared_results.txt ---
+fp_in: -15.0
+fp_squared_expected: 225.0
+fp_res_squared: 224.0
+relative_error: 4.444445e-03
+
+--- Line 177 of squared_results.txt ---
+fp_in: -0.25
+fp_squared_expected: 0.0625
+fp_res_squared: 0.0625
+relative_error: 0.000000e+00
+
+--- Line 178 of squared_results.txt ---
+fp_in: -0.28125
+fp_squared_expected: 0.0791015625
+fp_res_squared: 0.078125
+relative_error: 1.234568e-02
+
+--- Line 179 of squared_results.txt ---
+fp_in: -0.3125
+fp_squared_expected: 0.09765625
+fp_res_squared: 0.09375
+relative_error: 4.000000e-02
+
+--- Line 180 of squared_results.txt ---
+fp_in: -0.34375
+fp_squared_expected: 0.1181640625
+fp_res_squared: 0.1171875
+relative_error: 8.264462e-03
+
+--- Line 181 of squared_results.txt ---
+fp_in: -0.375
+fp_squared_expected: 0.140625
+fp_res_squared: 0.140625
+relative_error: 0.000000e+00
+
+--- Line 182 of squared_results.txt ---
+fp_in: -0.40625
+fp_squared_expected: 0.1650390625
+fp_res_squared: 0.15625
+relative_error: 5.325444e-02
+
+--- Line 183 of squared_results.txt ---
+fp_in: -0.4375
+fp_squared_expected: 0.19140625
+fp_res_squared: 0.1875
+relative_error: 2.040816e-02
+
+--- Line 184 of squared_results.txt ---
+fp_in: -0.46875
+fp_squared_expected: 0.2197265625
+fp_res_squared: 0.21875
+relative_error: 4.444445e-03
+
+--- Line 185 of squared_results.txt ---
+fp_in: -0.125
+fp_squared_expected: 0.015625
+fp_res_squared: 0.015625
+relative_error: 0.000000e+00
+
+--- Line 186 of squared_results.txt ---
+fp_in: -0.140625
+fp_squared_expected: 0.019775390625
+fp_res_squared: 0.01953125
+relative_error: 1.234568e-02
+
+--- Line 187 of squared_results.txt ---
+fp_in: -0.15625
+fp_squared_expected: 0.0244140625
+fp_res_squared: 0.0234375
+relative_error: 4.000000e-02
+
+--- Line 188 of squared_results.txt ---
+fp_in: -0.171875
+fp_squared_expected: 0.029541015625
+fp_res_squared: 0.029296875
+relative_error: 8.264462e-03
+
+--- Line 189 of squared_results.txt ---
+fp_in: -0.1875
+fp_squared_expected: 0.03515625
+fp_res_squared: 0.03515625
+relative_error: 0.000000e+00
+
+--- Line 190 of squared_results.txt ---
+fp_in: -0.203125
+fp_squared_expected: 0.041259765625
+fp_res_squared: 0.0390625
+relative_error: 5.325444e-02
+
+--- Line 191 of squared_results.txt ---
+fp_in: -0.21875
+fp_squared_expected: 0.0478515625
+fp_res_squared: 0.046875
+relative_error: 2.040816e-02
+
+--- Line 192 of squared_results.txt ---
+fp_in: -0.234375
+fp_squared_expected: 0.054931640625
+fp_res_squared: 0.0546875
+relative_error: 4.444445e-03
+
+--- Line 193 of squared_results.txt ---
+fp_in: -16.0
+fp_squared_expected: 256.0
+fp_res_squared: 256.0
+relative_error: 0.000000e+00
+
+--- Line 194 of squared_results.txt ---
+fp_in: -20.0
+fp_squared_expected: 400.0
+fp_res_squared: 384.0
+relative_error: 4.000000e-02
+
+--- Line 195 of squared_results.txt ---
+fp_in: -24.0
+fp_squared_expected: 576.0
+fp_res_squared: 576.0
+relative_error: 0.000000e+00
+
+--- Line 196 of squared_results.txt ---
+fp_in: -28.0
+fp_squared_expected: 784.0
+fp_res_squared: 768.0
+relative_error: 2.040816e-02
+
+--- Line 197 of squared_results.txt ---
+fp_in: -32.0
+fp_squared_expected: 1024.0
+fp_res_squared: 1024.0
+relative_error: 0.000000e+00
+
+--- Line 198 of squared_results.txt ---
+fp_in: -40.0
+fp_squared_expected: 1600.0
+fp_res_squared: 1536.0
+relative_error: 4.000000e-02
+
+--- Line 199 of squared_results.txt ---
+fp_in: -48.0
+fp_squared_expected: 2304.0
+fp_res_squared: 2304.0
+relative_error: 0.000000e+00
+
+--- Line 200 of squared_results.txt ---
+fp_in: -56.0
+fp_squared_expected: 3136.0
+fp_res_squared: 3072.0
+relative_error: 2.040816e-02
+
+--- Line 201 of squared_results.txt ---
+fp_in: -64.0
+fp_squared_expected: 4096.0
+fp_res_squared: 4096.0
+relative_error: 0.000000e+00
+
+--- Line 202 of squared_results.txt ---
+fp_in: -80.0
+fp_squared_expected: 6400.0
+fp_res_squared: 6144.0
+relative_error: 4.000000e-02
+
+--- Line 203 of squared_results.txt ---
+fp_in: -96.0
+fp_squared_expected: 9216.0
+fp_res_squared: 9216.0
+relative_error: 0.000000e+00
+
+--- Line 204 of squared_results.txt ---
+fp_in: -112.0
+fp_squared_expected: 12544.0
+fp_res_squared: 12288.0
+relative_error: 2.040816e-02
+
+--- Line 205 of squared_results.txt ---
+fp_in: -128.0
+fp_squared_expected: 16384.0
+fp_res_squared: 16384.0
+relative_error: 0.000000e+00
+
+--- Line 206 of squared_results.txt ---
+fp_in: -160.0
+fp_squared_expected: 25600.0
+fp_res_squared: 24576.0
+relative_error: 4.000000e-02
+
+--- Line 207 of squared_results.txt ---
+fp_in: -192.0
+fp_squared_expected: 36864.0
+fp_res_squared: 36864.0
+relative_error: 0.000000e+00
+
+--- Line 208 of squared_results.txt ---
+fp_in: -224.0
+fp_squared_expected: 50176.0
+fp_res_squared: 49152.0
+relative_error: 2.040816e-02
+
+--- Line 209 of squared_results.txt ---
+fp_in: -0.0625
+fp_squared_expected: 0.00390625
+fp_res_squared: 0.00390625
+relative_error: 0.000000e+00
+
+--- Line 210 of squared_results.txt ---
+fp_in: -0.078125
+fp_squared_expected: 0.006103515625
+fp_res_squared: 0.005859375
+relative_error: 4.000000e-02
+
+--- Line 211 of squared_results.txt ---
+fp_in: -0.09375
+fp_squared_expected: 0.0087890625
+fp_res_squared: 0.0087890625
+relative_error: 0.000000e+00
+
+--- Line 212 of squared_results.txt ---
+fp_in: -0.109375
+fp_squared_expected: 0.011962890625
+fp_res_squared: 0.01171875
+relative_error: 2.040816e-02
+
+--- Line 213 of squared_results.txt ---
+fp_in: -0.03125
+fp_squared_expected: 0.0009765625
+fp_res_squared: 0.0009765625
+relative_error: 0.000000e+00
+
+--- Line 214 of squared_results.txt ---
+fp_in: -0.0390625
+fp_squared_expected: 0.00152587890625
+fp_res_squared: 0.00146484375
+relative_error: 4.000000e-02
+
+--- Line 215 of squared_results.txt ---
+fp_in: -0.046875
+fp_squared_expected: 0.002197265625
+fp_res_squared: 0.002197265625
+relative_error: 0.000000e+00
+
+--- Line 216 of squared_results.txt ---
+fp_in: -0.0546875
+fp_squared_expected: 0.00299072265625
+fp_res_squared: 0.0029296875
+relative_error: 2.040816e-02
+
+--- Line 217 of squared_results.txt ---
+fp_in: -0.015625
+fp_squared_expected: 0.000244140625
+fp_res_squared: 0.000244140625
+relative_error: 0.000000e+00
+
+--- Line 218 of squared_results.txt ---
+fp_in: -0.01953125
+fp_squared_expected: 0.0003814697265625
+fp_res_squared: 0.0003662109375
+relative_error: 4.000000e-02
+
+--- Line 219 of squared_results.txt ---
+fp_in: -0.0234375
+fp_squared_expected: 0.00054931640625
+fp_res_squared: 0.00054931640625
+relative_error: 0.000000e+00
+
+--- Line 220 of squared_results.txt ---
+fp_in: -0.02734375
+fp_squared_expected: 0.0007476806640625
+fp_res_squared: 0.000732421875
+relative_error: 2.040816e-02
+
+--- Line 221 of squared_results.txt ---
+fp_in: -0.0078125
+fp_squared_expected: 6.103515625e-05
+fp_res_squared: 6.103515625e-05
+relative_error: 0.000000e+00
+
+--- Line 222 of squared_results.txt ---
+fp_in: -0.009765625
+fp_squared_expected: 9.5367431640625e-05
+fp_res_squared: 9.1552734375e-05
+relative_error: 4.000000e-02
+
+--- Line 223 of squared_results.txt ---
+fp_in: -0.01171875
+fp_squared_expected: 0.0001373291015625
+fp_res_squared: 0.0001373291015625
+relative_error: 0.000000e+00
+
+--- Line 224 of squared_results.txt ---
+fp_in: -0.013671875
+fp_squared_expected: 0.000186920166015625
+fp_res_squared: 0.00018310546875
+relative_error: 2.040816e-02
+
+--- Line 225 of squared_results.txt ---
+fp_in: -256.0
+fp_squared_expected: 65536.0
+fp_res_squared: 65536.0
+relative_error: 0.000000e+00
+
+--- Line 226 of squared_results.txt ---
+fp_in: -384.0
+fp_squared_expected: 147456.0
+fp_res_squared: 147456.0
+relative_error: 0.000000e+00
+
+--- Line 227 of squared_results.txt ---
+fp_in: -512.0
+fp_squared_expected: 262144.0
+fp_res_squared: 262144.0
+relative_error: 0.000000e+00
+
+--- Line 228 of squared_results.txt ---
+fp_in: -768.0
+fp_squared_expected: 589824.0
+fp_res_squared: 589824.0
+relative_error: 0.000000e+00
+
+--- Line 229 of squared_results.txt ---
+fp_in: -1024.0
+fp_squared_expected: 1048576.0
+fp_res_squared: 1048576.0
+relative_error: 0.000000e+00
+
+--- Line 230 of squared_results.txt ---
+fp_in: -1536.0
+fp_squared_expected: 2359296.0
+fp_res_squared: 2359296.0
+relative_error: 0.000000e+00
+
+--- Line 231 of squared_results.txt ---
+fp_in: -2048.0
+fp_squared_expected: 4194304.0
+fp_res_squared: 4194304.0
+relative_error: 0.000000e+00
+
+--- Line 232 of squared_results.txt ---
+fp_in: -3072.0
+fp_squared_expected: 9437184.0
+fp_res_squared: 9437184.0
+relative_error: 0.000000e+00
+
+--- Line 233 of squared_results.txt ---
+fp_in: -4096.0
+fp_squared_expected: 16777216.0
+fp_res_squared: 16777216.0
+relative_error: 0.000000e+00
+
+--- Line 234 of squared_results.txt ---
+fp_in: -6144.0
+fp_squared_expected: 37748736.0
+fp_res_squared: 37748736.0
+relative_error: 0.000000e+00
+
+--- Line 235 of squared_results.txt ---
+fp_in: -8192.0
+fp_squared_expected: 67108864.0
+fp_res_squared: 67108864.0
+relative_error: 0.000000e+00
+
+--- Line 236 of squared_results.txt ---
+fp_in: -12288.0
+fp_squared_expected: 150994944.0
+fp_res_squared: 150994944.0
+relative_error: 0.000000e+00
+
+--- Line 237 of squared_results.txt ---
+fp_in: -16384.0
+fp_squared_expected: 268435456.0
+fp_res_squared: 268435456.0
+relative_error: 0.000000e+00
+
+--- Line 238 of squared_results.txt ---
+fp_in: -24576.0
+fp_squared_expected: 603979776.0
+fp_res_squared: 603979776.0
+relative_error: 0.000000e+00
+
+--- Line 239 of squared_results.txt ---
+fp_in: -32768.0
+fp_squared_expected: 1073741824.0
+fp_res_squared: 1073741824.0
+relative_error: 0.000000e+00
+
+--- Line 240 of squared_results.txt ---
+fp_in: -49152.0
+fp_squared_expected: 2415919104.0
+fp_res_squared: 2415919104.0
+relative_error: 0.000000e+00
+
+--- Line 241 of squared_results.txt ---
+fp_in: -0.00390625
+fp_squared_expected: 1.52587890625e-05
+fp_res_squared: 1.52587890625e-05
+relative_error: 0.000000e+00
+
+--- Line 242 of squared_results.txt ---
+fp_in: -0.005859375
+fp_squared_expected: 3.4332275390625e-05
+fp_res_squared: 3.4332275390625e-05
+relative_error: 0.000000e+00
+
+--- Line 243 of squared_results.txt ---
+fp_in: -0.001953125
+fp_squared_expected: 3.814697265625e-06
+fp_res_squared: 3.814697265625e-06
+relative_error: 0.000000e+00
+
+--- Line 244 of squared_results.txt ---
+fp_in: -0.0029296875
+fp_squared_expected: 8.58306884765625e-06
+fp_res_squared: 8.58306884765625e-06
+relative_error: 0.000000e+00
+
+--- Line 245 of squared_results.txt ---
+fp_in: -0.0009765625
+fp_squared_expected: 9.5367431640625e-07
+fp_res_squared: 9.5367431640625e-07
+relative_error: 0.000000e+00
+
+--- Line 246 of squared_results.txt ---
+fp_in: -0.00146484375
+fp_squared_expected: 2.1457672119140625e-06
+fp_res_squared: 2.1457672119140625e-06
+relative_error: 0.000000e+00
+
+--- Line 247 of squared_results.txt ---
+fp_in: -0.00048828125
+fp_squared_expected: 2.384185791015625e-07
+fp_res_squared: 2.384185791015625e-07
+relative_error: 0.000000e+00
+
+--- Line 248 of squared_results.txt ---
+fp_in: -0.000732421875
+fp_squared_expected: 5.364418029785156e-07
+fp_res_squared: 5.364418029785156e-07
+relative_error: 0.000000e+00
+
+--- Line 249 of squared_results.txt ---
+fp_in: -0.000244140625
+fp_squared_expected: 5.960464477539063e-08
+fp_res_squared: 5.960464477539063e-08
+relative_error: 0.000000e+00
+
+--- Line 250 of squared_results.txt ---
+fp_in: -0.0003662109375
+fp_squared_expected: 1.341104507446289e-07
+fp_res_squared: 1.341104507446289e-07
+relative_error: 0.000000e+00
+
+--- Line 251 of squared_results.txt ---
+fp_in: -0.0001220703125
+fp_squared_expected: 1.4901161193847656e-08
+fp_res_squared: 1.4901161193847656e-08
+relative_error: 0.000000e+00
+
+--- Line 252 of squared_results.txt ---
+fp_in: -0.00018310546875
+fp_squared_expected: 3.3527612686157227e-08
+fp_res_squared: 3.3527612686157227e-08
+relative_error: 0.000000e+00
+
+--- Line 253 of squared_results.txt ---
+fp_in: -6.103515625e-05
+fp_squared_expected: 3.725290298461914e-09
+fp_res_squared: 3.725290298461914e-09
+relative_error: 0.000000e+00
+
+--- Line 254 of squared_results.txt ---
+fp_in: -9.1552734375e-05
+fp_squared_expected: 8.381903171539307e-09
+fp_res_squared: 8.381903171539307e-09
+relative_error: 0.000000e+00
+
+--- Line 255 of squared_results.txt ---
+fp_in: -3.0517578125e-05
+fp_squared_expected: 9.313225746154785e-10
+fp_res_squared: 9.313225746154785e-10
+relative_error: 0.000000e+00
+
+--- Line 256 of squared_results.txt ---
+fp_in: -4.57763671875e-05
+fp_squared_expected: 2.0954757928848267e-09
+fp_res_squared: 2.0954757928848267e-09
+relative_error: 0.000000e+00
+

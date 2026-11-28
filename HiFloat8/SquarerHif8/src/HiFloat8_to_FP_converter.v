@@ -40,17 +40,14 @@ D=4     (S, 11, Exp[4:1], M[0])             -> Exp= +-[8,15]
 
 _________Numeri Denormali________ X = (-1)^(S) x 2^(Exp - 23) x 1.0
 
-D=DML   (S, 0000, M[2:0])                 -> Exp = M = [1, 7]. M = 0 indica che il numero HiFloat8 è Zero
+D=DML   (S, 0000, M[2:0])                 -> Exp = M = [1, 7]. M = 0 indica che il numero HiFloat8 ï¿½ Zero
 
 */
 
 module HiFloat8_to_FP_converter (
-
     input  wire [7:0] hif8_in,    // In: HiFloat8 (8 bit)
     output wire [9:0] fp_out,     // Out: FP [S (1 bit), Exp_2scomp (6 bit), M (3 bit)] 
-
     output wire zero_flag_out	  // Flag zero
-
 );
 
 
@@ -95,7 +92,7 @@ end
 
 
 // Blocco procedurale per controllo del complemento a 2 dell'esponente di HiFloat8.
-// Qui nel caso Denormale (0000) do_complement vale 1 perchè nel blocco procedurale precedente, 
+// Qui nel caso Denormale (0000) do_complement vale 1 perchï¿½ nel blocco procedurale precedente, 
 // viene estratto il valore assoluto dell'esponente X in 2^(X).
 // Nel caso 0000, X = 23-M e non M-23. Dato che si vuole calcolare M-23, si mette
 // do_complement = 1
