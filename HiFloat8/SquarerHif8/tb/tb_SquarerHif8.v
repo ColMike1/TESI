@@ -35,9 +35,8 @@ module tb_squarer_HiF8();
             #10;
 
             // da finire
-            $fdisplay(file_handle, "| HIF8_IN=%b | HIF8IN_ISZERO=%b | FP_FROM_HIF8IN=%b | FULL_MANT=%b | FULL_MANT_SQUARED=%b | MANT_RES=%b | EXP_RES_TMP=%b | EXP_RES=%b | FP_RES=%b | HIF8_FROM_FP_RES=%b | FP_FROM_HIF8RES=%b",
+            $fdisplay(file_handle, "| HIF8_IN=%b | FP_FROM_HIF8IN=%b | FULL_MANT=%b | FULL_MANT_SQUARED=%b | MANT_RES=%b | EXP_RES_TMP=%b | EXP_RES=%b | FP_RES=%b | HIF8_FROM_FP_RES=%b | FP_FROM_HIF8RES=%b",
                                     hif8_in,
-                                    uut.hif8_in_iszero,
                                     uut.fp_in,
                                     uut.full_mant_in,
                                     uut.full_mant_in_squared,

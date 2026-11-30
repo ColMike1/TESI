@@ -85,8 +85,8 @@ scatter = ax.scatter(
 cbar = plt.colorbar(scatter, ax=ax)
 cbar.set_label('Relative Error (darker = more error)', fontsize=12)
 
-ax.set_title("Squarer Relative Error Map (FP10, FP32)", fontsize=14)
-ax.set_xlabel("FP_IN (decoded)", fontsize=12)
+ax.set_title("Squarer Relative Error Map (FP10_res, FP32)", fontsize=14)
+ax.set_xlabel("HiF8_in", fontsize=12)
 ax.set_ylabel("Expected Square (FP32)", fontsize=12)
 
 ax.set_xscale('symlog', base=2)

@@ -19,1538 +19,1538 @@ MEAN RELATIVE ERROR:    2.577259e-02
 ------------------------------------------------------------
 
 --- Line 1 of squared_results.txt ---
-Input (FP32): 1.1920928955078125e-07
+Input (HiF8): 1.1920928955078125e-07
 Expected (FP32): 1.1920928955078125e-07
-Output (HiFloat8): 1.1920928955078125e-07
+Output (HiF8): 1.1920928955078125e-07
 relative_error: 0.000000e+00
 
 --- Line 2 of squared_results.txt ---
-Input (FP32): 2.384185791015625e-07
+Input (HiF8): 2.384185791015625e-07
 Expected (FP32): 1.1920928955078125e-07
-Output (HiFloat8): 1.1920928955078125e-07
+Output (HiF8): 1.1920928955078125e-07
 relative_error: 0.000000e+00
 
 --- Line 3 of squared_results.txt ---
-Input (FP32): 4.76837158203125e-07
+Input (HiF8): 4.76837158203125e-07
 Expected (FP32): 1.1920928955078125e-07
-Output (HiFloat8): 1.1920928955078125e-07
+Output (HiF8): 1.1920928955078125e-07
 relative_error: 0.000000e+00
 
 --- Line 4 of squared_results.txt ---
-Input (FP32): 9.5367431640625e-07
+Input (HiF8): 9.5367431640625e-07
 Expected (FP32): 1.1920928955078125e-07
-Output (HiFloat8): 1.1920928955078125e-07
+Output (HiF8): 1.1920928955078125e-07
 relative_error: 0.000000e+00
 
 --- Line 5 of squared_results.txt ---
-Input (FP32): 1.9073486328125e-06
+Input (HiF8): 1.9073486328125e-06
 Expected (FP32): 1.1920928955078125e-07
-Output (HiFloat8): 1.1920928955078125e-07
+Output (HiF8): 1.1920928955078125e-07
 relative_error: 0.000000e+00
 
 --- Line 6 of squared_results.txt ---
-Input (FP32): 3.814697265625e-06
+Input (HiF8): 3.814697265625e-06
 Expected (FP32): 1.1920928955078125e-07
-Output (HiFloat8): 1.1920928955078125e-07
+Output (HiF8): 1.1920928955078125e-07
 relative_error: 0.000000e+00
 
 --- Line 7 of squared_results.txt ---
-Input (FP32): 7.62939453125e-06
+Input (HiF8): 7.62939453125e-06
 Expected (FP32): 1.1920928955078125e-07
-Output (HiFloat8): 1.1920928955078125e-07
+Output (HiF8): 1.1920928955078125e-07
 relative_error: 0.000000e+00
 
 --- Line 8 of squared_results.txt ---
-Input (FP32): 1.52587890625e-05
+Input (HiF8): 1.52587890625e-05
 Expected (FP32): 1.1920928955078125e-07
-Output (HiFloat8): 1.1920928955078125e-07
+Output (HiF8): 1.1920928955078125e-07
 relative_error: 0.000000e+00
 
 --- Line 9 of squared_results.txt ---
-Input (FP32): 1.0
+Input (HiF8): 1.0
 Expected (FP32): 1.0
-Output (HiFloat8): 1.0
+Output (HiF8): 1.0
 relative_error: 0.000000e+00
 
 --- Line 10 of squared_results.txt ---
-Input (FP32): 1.125
+Input (HiF8): 1.125
 Expected (FP32): 1.265625
-Output (HiFloat8): 1.25
+Output (HiF8): 1.25
 relative_error: 1.234568e-02
 
 --- Line 11 of squared_results.txt ---
-Input (FP32): 1.25
+Input (HiF8): 1.25
 Expected (FP32): 1.5625
-Output (HiFloat8): 1.5
+Output (HiF8): 1.5
 relative_error: 4.000000e-02
 
 --- Line 12 of squared_results.txt ---
-Input (FP32): 1.375
+Input (HiF8): 1.375
 Expected (FP32): 1.890625
-Output (HiFloat8): 1.875
+Output (HiF8): 1.875
 relative_error: 8.264462e-03
 
 --- Line 13 of squared_results.txt ---
-Input (FP32): 1.5
+Input (HiF8): 1.5
 Expected (FP32): 2.25
-Output (HiFloat8): 2.25
+Output (HiF8): 2.25
 relative_error: 0.000000e+00
 
 --- Line 14 of squared_results.txt ---
-Input (FP32): 1.625
+Input (HiF8): 1.625
 Expected (FP32): 2.640625
-Output (HiFloat8): 2.5
+Output (HiF8): 2.5
 relative_error: 5.325444e-02
 
 --- Line 15 of squared_results.txt ---
-Input (FP32): 1.75
+Input (HiF8): 1.75
 Expected (FP32): 3.0625
-Output (HiFloat8): 3.0
+Output (HiF8): 3.0
 relative_error: 2.040816e-02
 
 --- Line 16 of squared_results.txt ---
-Input (FP32): 1.875
+Input (HiF8): 1.875
 Expected (FP32): 3.515625
-Output (HiFloat8): 3.5
+Output (HiF8): 3.5
 relative_error: 4.444445e-03
 
 --- Line 17 of squared_results.txt ---
-Input (FP32): 2.0
+Input (HiF8): 2.0
 Expected (FP32): 4.0
-Output (HiFloat8): 4.0
+Output (HiF8): 4.0
 relative_error: 0.000000e+00
 
 --- Line 18 of squared_results.txt ---
-Input (FP32): 2.25
+Input (HiF8): 2.25
 Expected (FP32): 5.0625
-Output (HiFloat8): 5.0
+Output (HiF8): 5.0
 relative_error: 1.234568e-02
 
 --- Line 19 of squared_results.txt ---
-Input (FP32): 2.5
+Input (HiF8): 2.5
 Expected (FP32): 6.25
-Output (HiFloat8): 6.0
+Output (HiF8): 6.0
 relative_error: 4.000000e-02
 
 --- Line 20 of squared_results.txt ---
-Input (FP32): 2.75
+Input (HiF8): 2.75
 Expected (FP32): 7.5625
-Output (HiFloat8): 7.5
+Output (HiF8): 7.5
 relative_error: 8.264462e-03
 
 --- Line 21 of squared_results.txt ---
-Input (FP32): 3.0
+Input (HiF8): 3.0
 Expected (FP32): 9.0
-Output (HiFloat8): 9.0
+Output (HiF8): 9.0
 relative_error: 0.000000e+00
 
 --- Line 22 of squared_results.txt ---
-Input (FP32): 3.25
+Input (HiF8): 3.25
 Expected (FP32): 10.5625
-Output (HiFloat8): 10.0
+Output (HiF8): 10.0
 relative_error: 5.325444e-02
 
 --- Line 23 of squared_results.txt ---
-Input (FP32): 3.5
+Input (HiF8): 3.5
 Expected (FP32): 12.25
-Output (HiFloat8): 12.0
+Output (HiF8): 12.0
 relative_error: 2.040816e-02
 
 --- Line 24 of squared_results.txt ---
-Input (FP32): 3.75
+Input (HiF8): 3.75
 Expected (FP32): 14.0625
-Output (HiFloat8): 14.0
+Output (HiF8): 14.0
 relative_error: 4.444445e-03
 
 --- Line 25 of squared_results.txt ---
-Input (FP32): 0.5
+Input (HiF8): 0.5
 Expected (FP32): 0.25
-Output (HiFloat8): 0.25
+Output (HiF8): 0.25
 relative_error: 0.000000e+00
 
 --- Line 26 of squared_results.txt ---
-Input (FP32): 0.5625
+Input (HiF8): 0.5625
 Expected (FP32): 0.31640625
-Output (HiFloat8): 0.3125
+Output (HiF8): 0.3125
 relative_error: 1.234568e-02
 
 --- Line 27 of squared_results.txt ---
-Input (FP32): 0.625
+Input (HiF8): 0.625
 Expected (FP32): 0.390625
-Output (HiFloat8): 0.375
+Output (HiF8): 0.375
 relative_error: 4.000000e-02
 
 --- Line 28 of squared_results.txt ---
-Input (FP32): 0.6875
+Input (HiF8): 0.6875
 Expected (FP32): 0.47265625
-Output (HiFloat8): 0.46875
+Output (HiF8): 0.46875
 relative_error: 8.264462e-03
 
 --- Line 29 of squared_results.txt ---
-Input (FP32): 0.75
+Input (HiF8): 0.75
 Expected (FP32): 0.5625
-Output (HiFloat8): 0.5625
+Output (HiF8): 0.5625
 relative_error: 0.000000e+00
 
 --- Line 30 of squared_results.txt ---
-Input (FP32): 0.8125
+Input (HiF8): 0.8125
 Expected (FP32): 0.66015625
-Output (HiFloat8): 0.625
+Output (HiF8): 0.625
 relative_error: 5.325444e-02
 
 --- Line 31 of squared_results.txt ---
-Input (FP32): 0.875
+Input (HiF8): 0.875
 Expected (FP32): 0.765625
-Output (HiFloat8): 0.75
+Output (HiF8): 0.75
 relative_error: 2.040816e-02
 
 --- Line 32 of squared_results.txt ---
-Input (FP32): 0.9375
+Input (HiF8): 0.9375
 Expected (FP32): 0.87890625
-Output (HiFloat8): 0.875
+Output (HiF8): 0.875
 relative_error: 4.444445e-03
 
 --- Line 33 of squared_results.txt ---
-Input (FP32): 4.0
+Input (HiF8): 4.0
 Expected (FP32): 16.0
-Output (HiFloat8): 16.0
+Output (HiF8): 16.0
 relative_error: 0.000000e+00
 
 --- Line 34 of squared_results.txt ---
-Input (FP32): 4.5
+Input (HiF8): 4.5
 Expected (FP32): 20.25
-Output (HiFloat8): 20.0
+Output (HiF8): 20.0
 relative_error: 1.234568e-02
 
 --- Line 35 of squared_results.txt ---
-Input (FP32): 5.0
+Input (HiF8): 5.0
 Expected (FP32): 25.0
-Output (HiFloat8): 24.0
+Output (HiF8): 24.0
 relative_error: 4.000000e-02
 
 --- Line 36 of squared_results.txt ---
-Input (FP32): 5.5
+Input (HiF8): 5.5
 Expected (FP32): 30.25
-Output (HiFloat8): 32.0
+Output (HiF8): 32.0
 relative_error: 5.785124e-02
 
 --- Line 37 of squared_results.txt ---
-Input (FP32): 6.0
+Input (HiF8): 6.0
 Expected (FP32): 36.0
-Output (HiFloat8): 40.0
+Output (HiF8): 40.0
 relative_error: 1.111111e-01
 
 --- Line 38 of squared_results.txt ---
-Input (FP32): 6.5
+Input (HiF8): 6.5
 Expected (FP32): 42.25
-Output (HiFloat8): 40.0
+Output (HiF8): 40.0
 relative_error: 5.325444e-02
 
 --- Line 39 of squared_results.txt ---
-Input (FP32): 7.0
+Input (HiF8): 7.0
 Expected (FP32): 49.0
-Output (HiFloat8): 48.0
+Output (HiF8): 48.0
 relative_error: 2.040816e-02
 
 --- Line 40 of squared_results.txt ---
-Input (FP32): 7.5
+Input (HiF8): 7.5
 Expected (FP32): 56.25
-Output (HiFloat8): 56.0
+Output (HiF8): 56.0
 relative_error: 4.444445e-03
 
 --- Line 41 of squared_results.txt ---
-Input (FP32): 8.0
+Input (HiF8): 8.0
 Expected (FP32): 64.0
-Output (HiFloat8): 64.0
+Output (HiF8): 64.0
 relative_error: 0.000000e+00
 
 --- Line 42 of squared_results.txt ---
-Input (FP32): 9.0
+Input (HiF8): 9.0
 Expected (FP32): 81.0
-Output (HiFloat8): 80.0
+Output (HiF8): 80.0
 relative_error: 1.234568e-02
 
 --- Line 43 of squared_results.txt ---
-Input (FP32): 10.0
+Input (HiF8): 10.0
 Expected (FP32): 100.0
-Output (HiFloat8): 96.0
+Output (HiF8): 96.0
 relative_error: 4.000000e-02
 
 --- Line 44 of squared_results.txt ---
-Input (FP32): 11.0
+Input (HiF8): 11.0
 Expected (FP32): 121.0
-Output (HiFloat8): 128.0
+Output (HiF8): 128.0
 relative_error: 5.785124e-02
 
 --- Line 45 of squared_results.txt ---
-Input (FP32): 12.0
+Input (HiF8): 12.0
 Expected (FP32): 144.0
-Output (HiFloat8): 160.0
+Output (HiF8): 160.0
 relative_error: 1.111111e-01
 
 --- Line 46 of squared_results.txt ---
-Input (FP32): 13.0
+Input (HiF8): 13.0
 Expected (FP32): 169.0
-Output (HiFloat8): 160.0
+Output (HiF8): 160.0
 relative_error: 5.325444e-02
 
 --- Line 47 of squared_results.txt ---
-Input (FP32): 14.0
+Input (HiF8): 14.0
 Expected (FP32): 196.0
-Output (HiFloat8): 192.0
+Output (HiF8): 192.0
 relative_error: 2.040816e-02
 
 --- Line 48 of squared_results.txt ---
-Input (FP32): 15.0
+Input (HiF8): 15.0
 Expected (FP32): 225.0
-Output (HiFloat8): 224.0
+Output (HiF8): 224.0
 relative_error: 4.444445e-03
 
 --- Line 49 of squared_results.txt ---
-Input (FP32): 0.25
+Input (HiF8): 0.25
 Expected (FP32): 0.0625
-Output (HiFloat8): 0.0625
+Output (HiF8): 0.0625
 relative_error: 0.000000e+00
 
 --- Line 50 of squared_results.txt ---
-Input (FP32): 0.28125
+Input (HiF8): 0.28125
 Expected (FP32): 0.0791015625
-Output (HiFloat8): 0.078125
+Output (HiF8): 0.078125
 relative_error: 1.234568e-02
 
 --- Line 51 of squared_results.txt ---
-Input (FP32): 0.3125
+Input (HiF8): 0.3125
 Expected (FP32): 0.09765625
-Output (HiFloat8): 0.09375
+Output (HiF8): 0.09375
 relative_error: 4.000000e-02
 
 --- Line 52 of squared_results.txt ---
-Input (FP32): 0.34375
+Input (HiF8): 0.34375
 Expected (FP32): 0.1181640625
-Output (HiFloat8): 0.125
+Output (HiF8): 0.125
 relative_error: 5.785124e-02
 
 --- Line 53 of squared_results.txt ---
-Input (FP32): 0.375
+Input (HiF8): 0.375
 Expected (FP32): 0.140625
-Output (HiFloat8): 0.140625
+Output (HiF8): 0.140625
 relative_error: 0.000000e+00
 
 --- Line 54 of squared_results.txt ---
-Input (FP32): 0.40625
+Input (HiF8): 0.40625
 Expected (FP32): 0.1650390625
-Output (HiFloat8): 0.15625
+Output (HiF8): 0.15625
 relative_error: 5.325444e-02
 
 --- Line 55 of squared_results.txt ---
-Input (FP32): 0.4375
+Input (HiF8): 0.4375
 Expected (FP32): 0.19140625
-Output (HiFloat8): 0.1875
+Output (HiF8): 0.1875
 relative_error: 2.040816e-02
 
 --- Line 56 of squared_results.txt ---
-Input (FP32): 0.46875
+Input (HiF8): 0.46875
 Expected (FP32): 0.2197265625
-Output (HiFloat8): 0.21875
+Output (HiF8): 0.21875
 relative_error: 4.444445e-03
 
 --- Line 57 of squared_results.txt ---
-Input (FP32): 0.125
+Input (HiF8): 0.125
 Expected (FP32): 0.015625
-Output (HiFloat8): 0.015625
+Output (HiF8): 0.015625
 relative_error: 0.000000e+00
 
 --- Line 58 of squared_results.txt ---
-Input (FP32): 0.140625
+Input (HiF8): 0.140625
 Expected (FP32): 0.019775390625
-Output (HiFloat8): 0.01953125
+Output (HiF8): 0.01953125
 relative_error: 1.234568e-02
 
 --- Line 59 of squared_results.txt ---
-Input (FP32): 0.15625
+Input (HiF8): 0.15625
 Expected (FP32): 0.0244140625
-Output (HiFloat8): 0.0234375
+Output (HiF8): 0.0234375
 relative_error: 4.000000e-02
 
 --- Line 60 of squared_results.txt ---
-Input (FP32): 0.171875
+Input (HiF8): 0.171875
 Expected (FP32): 0.029541015625
-Output (HiFloat8): 0.03125
+Output (HiF8): 0.03125
 relative_error: 5.785124e-02
 
 --- Line 61 of squared_results.txt ---
-Input (FP32): 0.1875
+Input (HiF8): 0.1875
 Expected (FP32): 0.03515625
-Output (HiFloat8): 0.0390625
+Output (HiF8): 0.0390625
 relative_error: 1.111111e-01
 
 --- Line 62 of squared_results.txt ---
-Input (FP32): 0.203125
+Input (HiF8): 0.203125
 Expected (FP32): 0.041259765625
-Output (HiFloat8): 0.0390625
+Output (HiF8): 0.0390625
 relative_error: 5.325444e-02
 
 --- Line 63 of squared_results.txt ---
-Input (FP32): 0.21875
+Input (HiF8): 0.21875
 Expected (FP32): 0.0478515625
-Output (HiFloat8): 0.046875
+Output (HiF8): 0.046875
 relative_error: 2.040816e-02
 
 --- Line 64 of squared_results.txt ---
-Input (FP32): 0.234375
+Input (HiF8): 0.234375
 Expected (FP32): 0.054931640625
-Output (HiFloat8): 0.0546875
+Output (HiF8): 0.0546875
 relative_error: 4.444445e-03
 
 --- Line 65 of squared_results.txt ---
-Input (FP32): 16.0
+Input (HiF8): 16.0
 Expected (FP32): 256.0
-Output (HiFloat8): 256.0
+Output (HiF8): 256.0
 relative_error: 0.000000e+00
 
 --- Line 66 of squared_results.txt ---
-Input (FP32): 20.0
+Input (HiF8): 20.0
 Expected (FP32): 400.0
-Output (HiFloat8): 384.0
+Output (HiF8): 384.0
 relative_error: 4.000000e-02
 
 --- Line 67 of squared_results.txt ---
-Input (FP32): 24.0
+Input (HiF8): 24.0
 Expected (FP32): 576.0
-Output (HiFloat8): 512.0
+Output (HiF8): 512.0
 relative_error: 1.111111e-01
 
 --- Line 68 of squared_results.txt ---
-Input (FP32): 28.0
+Input (HiF8): 28.0
 Expected (FP32): 784.0
-Output (HiFloat8): 768.0
+Output (HiF8): 768.0
 relative_error: 2.040816e-02
 
 --- Line 69 of squared_results.txt ---
-Input (FP32): 32.0
+Input (HiF8): 32.0
 Expected (FP32): 1024.0
-Output (HiFloat8): 1024.0
+Output (HiF8): 1024.0
 relative_error: 0.000000e+00
 
 --- Line 70 of squared_results.txt ---
-Input (FP32): 40.0
+Input (HiF8): 40.0
 Expected (FP32): 1600.0
-Output (HiFloat8): 1536.0
+Output (HiF8): 1536.0
 relative_error: 4.000000e-02
 
 --- Line 71 of squared_results.txt ---
-Input (FP32): 48.0
+Input (HiF8): 48.0
 Expected (FP32): 2304.0
-Output (HiFloat8): 2048.0
+Output (HiF8): 2048.0
 relative_error: 1.111111e-01
 
 --- Line 72 of squared_results.txt ---
-Input (FP32): 56.0
+Input (HiF8): 56.0
 Expected (FP32): 3136.0
-Output (HiFloat8): 3072.0
+Output (HiF8): 3072.0
 relative_error: 2.040816e-02
 
 --- Line 73 of squared_results.txt ---
-Input (FP32): 64.0
+Input (HiF8): 64.0
 Expected (FP32): 4096.0
-Output (HiFloat8): 4096.0
+Output (HiF8): 4096.0
 relative_error: 0.000000e+00
 
 --- Line 74 of squared_results.txt ---
-Input (FP32): 80.0
+Input (HiF8): 80.0
 Expected (FP32): 6400.0
-Output (HiFloat8): 6144.0
+Output (HiF8): 6144.0
 relative_error: 4.000000e-02
 
 --- Line 75 of squared_results.txt ---
-Input (FP32): 96.0
+Input (HiF8): 96.0
 Expected (FP32): 9216.0
-Output (HiFloat8): 8192.0
+Output (HiF8): 8192.0
 relative_error: 1.111111e-01
 
 --- Line 76 of squared_results.txt ---
-Input (FP32): 112.0
+Input (HiF8): 112.0
 Expected (FP32): 12544.0
-Output (HiFloat8): 12288.0
+Output (HiF8): 12288.0
 relative_error: 2.040816e-02
 
 --- Line 77 of squared_results.txt ---
-Input (FP32): 128.0
+Input (HiF8): 128.0
 Expected (FP32): 16384.0
-Output (HiFloat8): 16384.0
+Output (HiF8): 16384.0
 relative_error: 0.000000e+00
 
 --- Line 78 of squared_results.txt ---
-Input (FP32): 160.0
+Input (HiF8): 160.0
 Expected (FP32): 25600.0
-Output (HiFloat8): 24576.0
+Output (HiF8): 24576.0
 relative_error: 4.000000e-02
 
 --- Line 79 of squared_results.txt ---
-Input (FP32): 192.0
+Input (HiF8): 192.0
 Expected (FP32): 36864.0
-Output (HiFloat8): 32768.0
+Output (HiF8): 32768.0
 relative_error: 1.111111e-01
 
 --- Line 80 of squared_results.txt ---
-Input (FP32): 224.0
+Input (HiF8): 224.0
 Expected (FP32): 49152.0
-Output (HiFloat8): 49152.0
+Output (HiF8): 49152.0
 relative_error: 0.000000e+00
 
 --- Line 81 of squared_results.txt ---
-Input (FP32): 0.0625
+Input (HiF8): 0.0625
 Expected (FP32): 0.00390625
-Output (HiFloat8): 0.00390625
+Output (HiF8): 0.00390625
 relative_error: 0.000000e+00
 
 --- Line 82 of squared_results.txt ---
-Input (FP32): 0.078125
+Input (HiF8): 0.078125
 Expected (FP32): 0.006103515625
-Output (HiFloat8): 0.005859375
+Output (HiF8): 0.005859375
 relative_error: 4.000000e-02
 
 --- Line 83 of squared_results.txt ---
-Input (FP32): 0.09375
+Input (HiF8): 0.09375
 Expected (FP32): 0.0087890625
-Output (HiFloat8): 0.009765625
+Output (HiF8): 0.009765625
 relative_error: 1.111111e-01
 
 --- Line 84 of squared_results.txt ---
-Input (FP32): 0.109375
+Input (HiF8): 0.109375
 Expected (FP32): 0.011962890625
-Output (HiFloat8): 0.01171875
+Output (HiF8): 0.01171875
 relative_error: 2.040816e-02
 
 --- Line 85 of squared_results.txt ---
-Input (FP32): 0.03125
+Input (HiF8): 0.03125
 Expected (FP32): 0.0009765625
-Output (HiFloat8): 0.0009765625
+Output (HiF8): 0.0009765625
 relative_error: 0.000000e+00
 
 --- Line 86 of squared_results.txt ---
-Input (FP32): 0.0390625
+Input (HiF8): 0.0390625
 Expected (FP32): 0.00152587890625
-Output (HiFloat8): 0.00146484375
+Output (HiF8): 0.00146484375
 relative_error: 4.000000e-02
 
 --- Line 87 of squared_results.txt ---
-Input (FP32): 0.046875
+Input (HiF8): 0.046875
 Expected (FP32): 0.002197265625
-Output (HiFloat8): 0.001953125
+Output (HiF8): 0.001953125
 relative_error: 1.111111e-01
 
 --- Line 88 of squared_results.txt ---
-Input (FP32): 0.0546875
+Input (HiF8): 0.0546875
 Expected (FP32): 0.00299072265625
-Output (HiFloat8): 0.0029296875
+Output (HiF8): 0.0029296875
 relative_error: 2.040816e-02
 
 --- Line 89 of squared_results.txt ---
-Input (FP32): 0.015625
+Input (HiF8): 0.015625
 Expected (FP32): 0.000244140625
-Output (HiFloat8): 0.000244140625
+Output (HiF8): 0.000244140625
 relative_error: 0.000000e+00
 
 --- Line 90 of squared_results.txt ---
-Input (FP32): 0.01953125
+Input (HiF8): 0.01953125
 Expected (FP32): 0.0003814697265625
-Output (HiFloat8): 0.0003662109375
+Output (HiF8): 0.0003662109375
 relative_error: 4.000000e-02
 
 --- Line 91 of squared_results.txt ---
-Input (FP32): 0.0234375
+Input (HiF8): 0.0234375
 Expected (FP32): 0.00054931640625
-Output (HiFloat8): 0.00048828125
+Output (HiF8): 0.00048828125
 relative_error: 1.111111e-01
 
 --- Line 92 of squared_results.txt ---
-Input (FP32): 0.02734375
+Input (HiF8): 0.02734375
 Expected (FP32): 0.0007476806640625
-Output (HiFloat8): 0.000732421875
+Output (HiF8): 0.000732421875
 relative_error: 2.040816e-02
 
 --- Line 93 of squared_results.txt ---
-Input (FP32): 0.0078125
+Input (HiF8): 0.0078125
 Expected (FP32): 6.103515625e-05
-Output (HiFloat8): 6.103515625e-05
+Output (HiF8): 6.103515625e-05
 relative_error: 0.000000e+00
 
 --- Line 94 of squared_results.txt ---
-Input (FP32): 0.009765625
+Input (HiF8): 0.009765625
 Expected (FP32): 9.5367431640625e-05
-Output (HiFloat8): 9.1552734375e-05
+Output (HiF8): 9.1552734375e-05
 relative_error: 4.000000e-02
 
 --- Line 95 of squared_results.txt ---
-Input (FP32): 0.01171875
+Input (HiF8): 0.01171875
 Expected (FP32): 0.0001373291015625
-Output (HiFloat8): 0.0001220703125
+Output (HiF8): 0.0001220703125
 relative_error: 1.111111e-01
 
 --- Line 96 of squared_results.txt ---
-Input (FP32): 0.013671875
+Input (HiF8): 0.013671875
 Expected (FP32): 0.000186920166015625
-Output (HiFloat8): 0.00018310546875
+Output (HiF8): 0.00018310546875
 relative_error: 2.040816e-02
 
 --- Line 97 of squared_results.txt ---
-Input (FP32): 256.0
+Input (HiF8): 256.0
 Expected (FP32): 49152.0
-Output (HiFloat8): 49152.0
+Output (HiF8): 49152.0
 relative_error: 0.000000e+00
 
 --- Line 98 of squared_results.txt ---
-Input (FP32): 384.0
+Input (HiF8): 384.0
 Expected (FP32): 49152.0
-Output (HiFloat8): 49152.0
+Output (HiF8): 49152.0
 relative_error: 0.000000e+00
 
 --- Line 99 of squared_results.txt ---
-Input (FP32): 512.0
+Input (HiF8): 512.0
 Expected (FP32): 49152.0
-Output (HiFloat8): 49152.0
+Output (HiF8): 49152.0
 relative_error: 0.000000e+00
 
 --- Line 100 of squared_results.txt ---
-Input (FP32): 768.0
+Input (HiF8): 768.0
 Expected (FP32): 49152.0
-Output (HiFloat8): 49152.0
+Output (HiF8): 49152.0
 relative_error: 0.000000e+00
 
 --- Line 101 of squared_results.txt ---
-Input (FP32): 1024.0
+Input (HiF8): 1024.0
 Expected (FP32): 49152.0
-Output (HiFloat8): 49152.0
+Output (HiF8): 49152.0
 relative_error: 0.000000e+00
 
 --- Line 102 of squared_results.txt ---
-Input (FP32): 1536.0
+Input (HiF8): 1536.0
 Expected (FP32): 49152.0
-Output (HiFloat8): 49152.0
+Output (HiF8): 49152.0
 relative_error: 0.000000e+00
 
 --- Line 103 of squared_results.txt ---
-Input (FP32): 2048.0
+Input (HiF8): 2048.0
 Expected (FP32): 49152.0
-Output (HiFloat8): 49152.0
+Output (HiF8): 49152.0
 relative_error: 0.000000e+00
 
 --- Line 104 of squared_results.txt ---
-Input (FP32): 3072.0
+Input (HiF8): 3072.0
 Expected (FP32): 49152.0
-Output (HiFloat8): 49152.0
+Output (HiF8): 49152.0
 relative_error: 0.000000e+00
 
 --- Line 105 of squared_results.txt ---
-Input (FP32): 4096.0
+Input (HiF8): 4096.0
 Expected (FP32): 49152.0
-Output (HiFloat8): 49152.0
+Output (HiF8): 49152.0
 relative_error: 0.000000e+00
 
 --- Line 106 of squared_results.txt ---
-Input (FP32): 6144.0
+Input (HiF8): 6144.0
 Expected (FP32): 49152.0
-Output (HiFloat8): 49152.0
+Output (HiF8): 49152.0
 relative_error: 0.000000e+00
 
 --- Line 107 of squared_results.txt ---
-Input (FP32): 8192.0
+Input (HiF8): 8192.0
 Expected (FP32): 49152.0
-Output (HiFloat8): 49152.0
+Output (HiF8): 49152.0
 relative_error: 0.000000e+00
 
 --- Line 108 of squared_results.txt ---
-Input (FP32): 12288.0
+Input (HiF8): 12288.0
 Expected (FP32): 49152.0
-Output (HiFloat8): 49152.0
+Output (HiF8): 49152.0
 relative_error: 0.000000e+00
 
 --- Line 109 of squared_results.txt ---
-Input (FP32): 16384.0
+Input (HiF8): 16384.0
 Expected (FP32): 49152.0
-Output (HiFloat8): 49152.0
+Output (HiF8): 49152.0
 relative_error: 0.000000e+00
 
 --- Line 110 of squared_results.txt ---
-Input (FP32): 24576.0
+Input (HiF8): 24576.0
 Expected (FP32): 49152.0
-Output (HiFloat8): 49152.0
+Output (HiF8): 49152.0
 relative_error: 0.000000e+00
 
 --- Line 111 of squared_results.txt ---
-Input (FP32): 32768.0
+Input (HiF8): 32768.0
 Expected (FP32): 49152.0
-Output (HiFloat8): 49152.0
+Output (HiF8): 49152.0
 relative_error: 0.000000e+00
 
 --- Line 112 of squared_results.txt ---
-Input (FP32): 49152.0
+Input (HiF8): 49152.0
 Expected (FP32): 49152.0
-Output (HiFloat8): 49152.0
+Output (HiF8): 49152.0
 relative_error: 0.000000e+00
 
 --- Line 113 of squared_results.txt ---
-Input (FP32): 0.00390625
+Input (HiF8): 0.00390625
 Expected (FP32): 1.52587890625e-05
-Output (HiFloat8): 1.52587890625e-05
+Output (HiF8): 1.52587890625e-05
 relative_error: 0.000000e+00
 
 --- Line 114 of squared_results.txt ---
-Input (FP32): 0.005859375
+Input (HiF8): 0.005859375
 Expected (FP32): 3.4332275390625e-05
-Output (HiFloat8): 3.0517578125e-05
+Output (HiF8): 3.0517578125e-05
 relative_error: 1.111111e-01
 
 --- Line 115 of squared_results.txt ---
-Input (FP32): 0.001953125
+Input (HiF8): 0.001953125
 Expected (FP32): 3.814697265625e-06
-Output (HiFloat8): 3.814697265625e-06
+Output (HiF8): 3.814697265625e-06
 relative_error: 0.000000e+00
 
 --- Line 116 of squared_results.txt ---
-Input (FP32): 0.0029296875
+Input (HiF8): 0.0029296875
 Expected (FP32): 8.58306884765625e-06
-Output (HiFloat8): 7.62939453125e-06
+Output (HiF8): 7.62939453125e-06
 relative_error: 1.111111e-01
 
 --- Line 117 of squared_results.txt ---
-Input (FP32): 0.0009765625
+Input (HiF8): 0.0009765625
 Expected (FP32): 9.5367431640625e-07
-Output (HiFloat8): 9.5367431640625e-07
+Output (HiF8): 9.5367431640625e-07
 relative_error: 0.000000e+00
 
 --- Line 118 of squared_results.txt ---
-Input (FP32): 0.00146484375
+Input (HiF8): 0.00146484375
 Expected (FP32): 2.1457672119140625e-06
-Output (HiFloat8): 1.9073486328125e-06
+Output (HiF8): 1.9073486328125e-06
 relative_error: 1.111111e-01
 
 --- Line 119 of squared_results.txt ---
-Input (FP32): 0.00048828125
+Input (HiF8): 0.00048828125
 Expected (FP32): 2.384185791015625e-07
-Output (HiFloat8): 2.384185791015625e-07
+Output (HiF8): 2.384185791015625e-07
 relative_error: 0.000000e+00
 
 --- Line 120 of squared_results.txt ---
-Input (FP32): 0.000732421875
+Input (HiF8): 0.000732421875
 Expected (FP32): 5.364418029785156e-07
-Output (HiFloat8): 4.76837158203125e-07
+Output (HiF8): 4.76837158203125e-07
 relative_error: 1.111111e-01
 
 --- Line 121 of squared_results.txt ---
-Input (FP32): 0.000244140625
+Input (HiF8): 0.000244140625
 Expected (FP32): 1.1920928955078125e-07
-Output (HiFloat8): 1.1920928955078125e-07
+Output (HiF8): 1.1920928955078125e-07
 relative_error: 0.000000e+00
 
 --- Line 122 of squared_results.txt ---
-Input (FP32): 0.0003662109375
+Input (HiF8): 0.0003662109375
 Expected (FP32): 1.1920928955078125e-07
-Output (HiFloat8): 1.1920928955078125e-07
+Output (HiF8): 1.1920928955078125e-07
 relative_error: 0.000000e+00
 
 --- Line 123 of squared_results.txt ---
-Input (FP32): 0.0001220703125
+Input (HiF8): 0.0001220703125
 Expected (FP32): 1.1920928955078125e-07
-Output (HiFloat8): 1.1920928955078125e-07
+Output (HiF8): 1.1920928955078125e-07
 relative_error: 0.000000e+00
 
 --- Line 124 of squared_results.txt ---
-Input (FP32): 0.00018310546875
+Input (HiF8): 0.00018310546875
 Expected (FP32): 1.1920928955078125e-07
-Output (HiFloat8): 1.1920928955078125e-07
+Output (HiF8): 1.1920928955078125e-07
 relative_error: 0.000000e+00
 
 --- Line 125 of squared_results.txt ---
-Input (FP32): 6.103515625e-05
+Input (HiF8): 6.103515625e-05
 Expected (FP32): 1.1920928955078125e-07
-Output (HiFloat8): 1.1920928955078125e-07
+Output (HiF8): 1.1920928955078125e-07
 relative_error: 0.000000e+00
 
 --- Line 126 of squared_results.txt ---
-Input (FP32): 9.1552734375e-05
+Input (HiF8): 9.1552734375e-05
 Expected (FP32): 1.1920928955078125e-07
-Output (HiFloat8): 1.1920928955078125e-07
+Output (HiF8): 1.1920928955078125e-07
 relative_error: 0.000000e+00
 
 --- Line 127 of squared_results.txt ---
-Input (FP32): 3.0517578125e-05
+Input (HiF8): 3.0517578125e-05
 Expected (FP32): 1.1920928955078125e-07
-Output (HiFloat8): 1.1920928955078125e-07
+Output (HiF8): 1.1920928955078125e-07
 relative_error: 0.000000e+00
 
 --- Line 128 of squared_results.txt ---
-Input (FP32): 4.57763671875e-05
+Input (HiF8): 4.57763671875e-05
 Expected (FP32): 1.1920928955078125e-07
-Output (HiFloat8): 1.1920928955078125e-07
+Output (HiF8): 1.1920928955078125e-07
 relative_error: 0.000000e+00
 
 --- Line 129 of squared_results.txt ---
-Input (FP32): -1.1920928955078125e-07
+Input (HiF8): -1.1920928955078125e-07
 Expected (FP32): 1.1920928955078125e-07
-Output (HiFloat8): 1.1920928955078125e-07
+Output (HiF8): 1.1920928955078125e-07
 relative_error: 0.000000e+00
 
 --- Line 130 of squared_results.txt ---
-Input (FP32): -2.384185791015625e-07
+Input (HiF8): -2.384185791015625e-07
 Expected (FP32): 1.1920928955078125e-07
-Output (HiFloat8): 1.1920928955078125e-07
+Output (HiF8): 1.1920928955078125e-07
 relative_error: 0.000000e+00
 
 --- Line 131 of squared_results.txt ---
-Input (FP32): -4.76837158203125e-07
+Input (HiF8): -4.76837158203125e-07
 Expected (FP32): 1.1920928955078125e-07
-Output (HiFloat8): 1.1920928955078125e-07
+Output (HiF8): 1.1920928955078125e-07
 relative_error: 0.000000e+00
 
 --- Line 132 of squared_results.txt ---
-Input (FP32): -9.5367431640625e-07
+Input (HiF8): -9.5367431640625e-07
 Expected (FP32): 1.1920928955078125e-07
-Output (HiFloat8): 1.1920928955078125e-07
+Output (HiF8): 1.1920928955078125e-07
 relative_error: 0.000000e+00
 
 --- Line 133 of squared_results.txt ---
-Input (FP32): -1.9073486328125e-06
+Input (HiF8): -1.9073486328125e-06
 Expected (FP32): 1.1920928955078125e-07
-Output (HiFloat8): 1.1920928955078125e-07
+Output (HiF8): 1.1920928955078125e-07
 relative_error: 0.000000e+00
 
 --- Line 134 of squared_results.txt ---
-Input (FP32): -3.814697265625e-06
+Input (HiF8): -3.814697265625e-06
 Expected (FP32): 1.1920928955078125e-07
-Output (HiFloat8): 1.1920928955078125e-07
+Output (HiF8): 1.1920928955078125e-07
 relative_error: 0.000000e+00
 
 --- Line 135 of squared_results.txt ---
-Input (FP32): -7.62939453125e-06
+Input (HiF8): -7.62939453125e-06
 Expected (FP32): 1.1920928955078125e-07
-Output (HiFloat8): 1.1920928955078125e-07
+Output (HiF8): 1.1920928955078125e-07
 relative_error: 0.000000e+00
 
 --- Line 136 of squared_results.txt ---
-Input (FP32): -1.52587890625e-05
+Input (HiF8): -1.52587890625e-05
 Expected (FP32): 1.1920928955078125e-07
-Output (HiFloat8): 1.1920928955078125e-07
+Output (HiF8): 1.1920928955078125e-07
 relative_error: 0.000000e+00
 
 --- Line 137 of squared_results.txt ---
-Input (FP32): -1.0
+Input (HiF8): -1.0
 Expected (FP32): 1.0
-Output (HiFloat8): 1.0
+Output (HiF8): 1.0
 relative_error: 0.000000e+00
 
 --- Line 138 of squared_results.txt ---
-Input (FP32): -1.125
+Input (HiF8): -1.125
 Expected (FP32): 1.265625
-Output (HiFloat8): 1.25
+Output (HiF8): 1.25
 relative_error: 1.234568e-02
 
 --- Line 139 of squared_results.txt ---
-Input (FP32): -1.25
+Input (HiF8): -1.25
 Expected (FP32): 1.5625
-Output (HiFloat8): 1.5
+Output (HiF8): 1.5
 relative_error: 4.000000e-02
 
 --- Line 140 of squared_results.txt ---
-Input (FP32): -1.375
+Input (HiF8): -1.375
 Expected (FP32): 1.890625
-Output (HiFloat8): 1.875
+Output (HiF8): 1.875
 relative_error: 8.264462e-03
 
 --- Line 141 of squared_results.txt ---
-Input (FP32): -1.5
+Input (HiF8): -1.5
 Expected (FP32): 2.25
-Output (HiFloat8): 2.25
+Output (HiF8): 2.25
 relative_error: 0.000000e+00
 
 --- Line 142 of squared_results.txt ---
-Input (FP32): -1.625
+Input (HiF8): -1.625
 Expected (FP32): 2.640625
-Output (HiFloat8): 2.5
+Output (HiF8): 2.5
 relative_error: 5.325444e-02
 
 --- Line 143 of squared_results.txt ---
-Input (FP32): -1.75
+Input (HiF8): -1.75
 Expected (FP32): 3.0625
-Output (HiFloat8): 3.0
+Output (HiF8): 3.0
 relative_error: 2.040816e-02
 
 --- Line 144 of squared_results.txt ---
-Input (FP32): -1.875
+Input (HiF8): -1.875
 Expected (FP32): 3.515625
-Output (HiFloat8): 3.5
+Output (HiF8): 3.5
 relative_error: 4.444445e-03
 
 --- Line 145 of squared_results.txt ---
-Input (FP32): -2.0
+Input (HiF8): -2.0
 Expected (FP32): 4.0
-Output (HiFloat8): 4.0
+Output (HiF8): 4.0
 relative_error: 0.000000e+00
 
 --- Line 146 of squared_results.txt ---
-Input (FP32): -2.25
+Input (HiF8): -2.25
 Expected (FP32): 5.0625
-Output (HiFloat8): 5.0
+Output (HiF8): 5.0
 relative_error: 1.234568e-02
 
 --- Line 147 of squared_results.txt ---
-Input (FP32): -2.5
+Input (HiF8): -2.5
 Expected (FP32): 6.25
-Output (HiFloat8): 6.0
+Output (HiF8): 6.0
 relative_error: 4.000000e-02
 
 --- Line 148 of squared_results.txt ---
-Input (FP32): -2.75
+Input (HiF8): -2.75
 Expected (FP32): 7.5625
-Output (HiFloat8): 7.5
+Output (HiF8): 7.5
 relative_error: 8.264462e-03
 
 --- Line 149 of squared_results.txt ---
-Input (FP32): -3.0
+Input (HiF8): -3.0
 Expected (FP32): 9.0
-Output (HiFloat8): 9.0
+Output (HiF8): 9.0
 relative_error: 0.000000e+00
 
 --- Line 150 of squared_results.txt ---
-Input (FP32): -3.25
+Input (HiF8): -3.25
 Expected (FP32): 10.5625
-Output (HiFloat8): 10.0
+Output (HiF8): 10.0
 relative_error: 5.325444e-02
 
 --- Line 151 of squared_results.txt ---
-Input (FP32): -3.5
+Input (HiF8): -3.5
 Expected (FP32): 12.25
-Output (HiFloat8): 12.0
+Output (HiF8): 12.0
 relative_error: 2.040816e-02
 
 --- Line 152 of squared_results.txt ---
-Input (FP32): -3.75
+Input (HiF8): -3.75
 Expected (FP32): 14.0625
-Output (HiFloat8): 14.0
+Output (HiF8): 14.0
 relative_error: 4.444445e-03
 
 --- Line 153 of squared_results.txt ---
-Input (FP32): -0.5
+Input (HiF8): -0.5
 Expected (FP32): 0.25
-Output (HiFloat8): 0.25
+Output (HiF8): 0.25
 relative_error: 0.000000e+00
 
 --- Line 154 of squared_results.txt ---
-Input (FP32): -0.5625
+Input (HiF8): -0.5625
 Expected (FP32): 0.31640625
-Output (HiFloat8): 0.3125
+Output (HiF8): 0.3125
 relative_error: 1.234568e-02
 
 --- Line 155 of squared_results.txt ---
-Input (FP32): -0.625
+Input (HiF8): -0.625
 Expected (FP32): 0.390625
-Output (HiFloat8): 0.375
+Output (HiF8): 0.375
 relative_error: 4.000000e-02
 
 --- Line 156 of squared_results.txt ---
-Input (FP32): -0.6875
+Input (HiF8): -0.6875
 Expected (FP32): 0.47265625
-Output (HiFloat8): 0.46875
+Output (HiF8): 0.46875
 relative_error: 8.264462e-03
 
 --- Line 157 of squared_results.txt ---
-Input (FP32): -0.75
+Input (HiF8): -0.75
 Expected (FP32): 0.5625
-Output (HiFloat8): 0.5625
+Output (HiF8): 0.5625
 relative_error: 0.000000e+00
 
 --- Line 158 of squared_results.txt ---
-Input (FP32): -0.8125
+Input (HiF8): -0.8125
 Expected (FP32): 0.66015625
-Output (HiFloat8): 0.625
+Output (HiF8): 0.625
 relative_error: 5.325444e-02
 
 --- Line 159 of squared_results.txt ---
-Input (FP32): -0.875
+Input (HiF8): -0.875
 Expected (FP32): 0.765625
-Output (HiFloat8): 0.75
+Output (HiF8): 0.75
 relative_error: 2.040816e-02
 
 --- Line 160 of squared_results.txt ---
-Input (FP32): -0.9375
+Input (HiF8): -0.9375
 Expected (FP32): 0.87890625
-Output (HiFloat8): 0.875
+Output (HiF8): 0.875
 relative_error: 4.444445e-03
 
 --- Line 161 of squared_results.txt ---
-Input (FP32): -4.0
+Input (HiF8): -4.0
 Expected (FP32): 16.0
-Output (HiFloat8): 16.0
+Output (HiF8): 16.0
 relative_error: 0.000000e+00
 
 --- Line 162 of squared_results.txt ---
-Input (FP32): -4.5
+Input (HiF8): -4.5
 Expected (FP32): 20.25
-Output (HiFloat8): 20.0
+Output (HiF8): 20.0
 relative_error: 1.234568e-02
 
 --- Line 163 of squared_results.txt ---
-Input (FP32): -5.0
+Input (HiF8): -5.0
 Expected (FP32): 25.0
-Output (HiFloat8): 24.0
+Output (HiF8): 24.0
 relative_error: 4.000000e-02
 
 --- Line 164 of squared_results.txt ---
-Input (FP32): -5.5
+Input (HiF8): -5.5
 Expected (FP32): 30.25
-Output (HiFloat8): 32.0
+Output (HiF8): 32.0
 relative_error: 5.785124e-02
 
 --- Line 165 of squared_results.txt ---
-Input (FP32): -6.0
+Input (HiF8): -6.0
 Expected (FP32): 36.0
-Output (HiFloat8): 40.0
+Output (HiF8): 40.0
 relative_error: 1.111111e-01
 
 --- Line 166 of squared_results.txt ---
-Input (FP32): -6.5
+Input (HiF8): -6.5
 Expected (FP32): 42.25
-Output (HiFloat8): 40.0
+Output (HiF8): 40.0
 relative_error: 5.325444e-02
 
 --- Line 167 of squared_results.txt ---
-Input (FP32): -7.0
+Input (HiF8): -7.0
 Expected (FP32): 49.0
-Output (HiFloat8): 48.0
+Output (HiF8): 48.0
 relative_error: 2.040816e-02
 
 --- Line 168 of squared_results.txt ---
-Input (FP32): -7.5
+Input (HiF8): -7.5
 Expected (FP32): 56.25
-Output (HiFloat8): 56.0
+Output (HiF8): 56.0
 relative_error: 4.444445e-03
 
 --- Line 169 of squared_results.txt ---
-Input (FP32): -8.0
+Input (HiF8): -8.0
 Expected (FP32): 64.0
-Output (HiFloat8): 64.0
+Output (HiF8): 64.0
 relative_error: 0.000000e+00
 
 --- Line 170 of squared_results.txt ---
-Input (FP32): -9.0
+Input (HiF8): -9.0
 Expected (FP32): 81.0
-Output (HiFloat8): 80.0
+Output (HiF8): 80.0
 relative_error: 1.234568e-02
 
 --- Line 171 of squared_results.txt ---
-Input (FP32): -10.0
+Input (HiF8): -10.0
 Expected (FP32): 100.0
-Output (HiFloat8): 96.0
+Output (HiF8): 96.0
 relative_error: 4.000000e-02
 
 --- Line 172 of squared_results.txt ---
-Input (FP32): -11.0
+Input (HiF8): -11.0
 Expected (FP32): 121.0
-Output (HiFloat8): 128.0
+Output (HiF8): 128.0
 relative_error: 5.785124e-02
 
 --- Line 173 of squared_results.txt ---
-Input (FP32): -12.0
+Input (HiF8): -12.0
 Expected (FP32): 144.0
-Output (HiFloat8): 160.0
+Output (HiF8): 160.0
 relative_error: 1.111111e-01
 
 --- Line 174 of squared_results.txt ---
-Input (FP32): -13.0
+Input (HiF8): -13.0
 Expected (FP32): 169.0
-Output (HiFloat8): 160.0
+Output (HiF8): 160.0
 relative_error: 5.325444e-02
 
 --- Line 175 of squared_results.txt ---
-Input (FP32): -14.0
+Input (HiF8): -14.0
 Expected (FP32): 196.0
-Output (HiFloat8): 192.0
+Output (HiF8): 192.0
 relative_error: 2.040816e-02
 
 --- Line 176 of squared_results.txt ---
-Input (FP32): -15.0
+Input (HiF8): -15.0
 Expected (FP32): 225.0
-Output (HiFloat8): 224.0
+Output (HiF8): 224.0
 relative_error: 4.444445e-03
 
 --- Line 177 of squared_results.txt ---
-Input (FP32): -0.25
+Input (HiF8): -0.25
 Expected (FP32): 0.0625
-Output (HiFloat8): 0.0625
+Output (HiF8): 0.0625
 relative_error: 0.000000e+00
 
 --- Line 178 of squared_results.txt ---
-Input (FP32): -0.28125
+Input (HiF8): -0.28125
 Expected (FP32): 0.0791015625
-Output (HiFloat8): 0.078125
+Output (HiF8): 0.078125
 relative_error: 1.234568e-02
 
 --- Line 179 of squared_results.txt ---
-Input (FP32): -0.3125
+Input (HiF8): -0.3125
 Expected (FP32): 0.09765625
-Output (HiFloat8): 0.09375
+Output (HiF8): 0.09375
 relative_error: 4.000000e-02
 
 --- Line 180 of squared_results.txt ---
-Input (FP32): -0.34375
+Input (HiF8): -0.34375
 Expected (FP32): 0.1181640625
-Output (HiFloat8): 0.125
+Output (HiF8): 0.125
 relative_error: 5.785124e-02
 
 --- Line 181 of squared_results.txt ---
-Input (FP32): -0.375
+Input (HiF8): -0.375
 Expected (FP32): 0.140625
-Output (HiFloat8): 0.140625
+Output (HiF8): 0.140625
 relative_error: 0.000000e+00
 
 --- Line 182 of squared_results.txt ---
-Input (FP32): -0.40625
+Input (HiF8): -0.40625
 Expected (FP32): 0.1650390625
-Output (HiFloat8): 0.15625
+Output (HiF8): 0.15625
 relative_error: 5.325444e-02
 
 --- Line 183 of squared_results.txt ---
-Input (FP32): -0.4375
+Input (HiF8): -0.4375
 Expected (FP32): 0.19140625
-Output (HiFloat8): 0.1875
+Output (HiF8): 0.1875
 relative_error: 2.040816e-02
 
 --- Line 184 of squared_results.txt ---
-Input (FP32): -0.46875
+Input (HiF8): -0.46875
 Expected (FP32): 0.2197265625
-Output (HiFloat8): 0.21875
+Output (HiF8): 0.21875
 relative_error: 4.444445e-03
 
 --- Line 185 of squared_results.txt ---
-Input (FP32): -0.125
+Input (HiF8): -0.125
 Expected (FP32): 0.015625
-Output (HiFloat8): 0.015625
+Output (HiF8): 0.015625
 relative_error: 0.000000e+00
 
 --- Line 186 of squared_results.txt ---
-Input (FP32): -0.140625
+Input (HiF8): -0.140625
 Expected (FP32): 0.019775390625
-Output (HiFloat8): 0.01953125
+Output (HiF8): 0.01953125
 relative_error: 1.234568e-02
 
 --- Line 187 of squared_results.txt ---
-Input (FP32): -0.15625
+Input (HiF8): -0.15625
 Expected (FP32): 0.0244140625
-Output (HiFloat8): 0.0234375
+Output (HiF8): 0.0234375
 relative_error: 4.000000e-02
 
 --- Line 188 of squared_results.txt ---
-Input (FP32): -0.171875
+Input (HiF8): -0.171875
 Expected (FP32): 0.029541015625
-Output (HiFloat8): 0.03125
+Output (HiF8): 0.03125
 relative_error: 5.785124e-02
 
 --- Line 189 of squared_results.txt ---
-Input (FP32): -0.1875
+Input (HiF8): -0.1875
 Expected (FP32): 0.03515625
-Output (HiFloat8): 0.0390625
+Output (HiF8): 0.0390625
 relative_error: 1.111111e-01
 
 --- Line 190 of squared_results.txt ---
-Input (FP32): -0.203125
+Input (HiF8): -0.203125
 Expected (FP32): 0.041259765625
-Output (HiFloat8): 0.0390625
+Output (HiF8): 0.0390625
 relative_error: 5.325444e-02
 
 --- Line 191 of squared_results.txt ---
-Input (FP32): -0.21875
+Input (HiF8): -0.21875
 Expected (FP32): 0.0478515625
-Output (HiFloat8): 0.046875
+Output (HiF8): 0.046875
 relative_error: 2.040816e-02
 
 --- Line 192 of squared_results.txt ---
-Input (FP32): -0.234375
+Input (HiF8): -0.234375
 Expected (FP32): 0.054931640625
-Output (HiFloat8): 0.0546875
+Output (HiF8): 0.0546875
 relative_error: 4.444445e-03
 
 --- Line 193 of squared_results.txt ---
-Input (FP32): -16.0
+Input (HiF8): -16.0
 Expected (FP32): 256.0
-Output (HiFloat8): 256.0
+Output (HiF8): 256.0
 relative_error: 0.000000e+00
 
 --- Line 194 of squared_results.txt ---
-Input (FP32): -20.0
+Input (HiF8): -20.0
 Expected (FP32): 400.0
-Output (HiFloat8): 384.0
+Output (HiF8): 384.0
 relative_error: 4.000000e-02
 
 --- Line 195 of squared_results.txt ---
-Input (FP32): -24.0
+Input (HiF8): -24.0
 Expected (FP32): 576.0
-Output (HiFloat8): 512.0
+Output (HiF8): 512.0
 relative_error: 1.111111e-01
 
 --- Line 196 of squared_results.txt ---
-Input (FP32): -28.0
+Input (HiF8): -28.0
 Expected (FP32): 784.0
-Output (HiFloat8): 768.0
+Output (HiF8): 768.0
 relative_error: 2.040816e-02
 
 --- Line 197 of squared_results.txt ---
-Input (FP32): -32.0
+Input (HiF8): -32.0
 Expected (FP32): 1024.0
-Output (HiFloat8): 1024.0
+Output (HiF8): 1024.0
 relative_error: 0.000000e+00
 
 --- Line 198 of squared_results.txt ---
-Input (FP32): -40.0
+Input (HiF8): -40.0
 Expected (FP32): 1600.0
-Output (HiFloat8): 1536.0
+Output (HiF8): 1536.0
 relative_error: 4.000000e-02
 
 --- Line 199 of squared_results.txt ---
-Input (FP32): -48.0
+Input (HiF8): -48.0
 Expected (FP32): 2304.0
-Output (HiFloat8): 2048.0
+Output (HiF8): 2048.0
 relative_error: 1.111111e-01
 
 --- Line 200 of squared_results.txt ---
-Input (FP32): -56.0
+Input (HiF8): -56.0
 Expected (FP32): 3136.0
-Output (HiFloat8): 3072.0
+Output (HiF8): 3072.0
 relative_error: 2.040816e-02
 
 --- Line 201 of squared_results.txt ---
-Input (FP32): -64.0
+Input (HiF8): -64.0
 Expected (FP32): 4096.0
-Output (HiFloat8): 4096.0
+Output (HiF8): 4096.0
 relative_error: 0.000000e+00
 
 --- Line 202 of squared_results.txt ---
-Input (FP32): -80.0
+Input (HiF8): -80.0
 Expected (FP32): 6400.0
-Output (HiFloat8): 6144.0
+Output (HiF8): 6144.0
 relative_error: 4.000000e-02
 
 --- Line 203 of squared_results.txt ---
-Input (FP32): -96.0
+Input (HiF8): -96.0
 Expected (FP32): 9216.0
-Output (HiFloat8): 8192.0
+Output (HiF8): 8192.0
 relative_error: 1.111111e-01
 
 --- Line 204 of squared_results.txt ---
-Input (FP32): -112.0
+Input (HiF8): -112.0
 Expected (FP32): 12544.0
-Output (HiFloat8): 12288.0
+Output (HiF8): 12288.0
 relative_error: 2.040816e-02
 
 --- Line 205 of squared_results.txt ---
-Input (FP32): -128.0
+Input (HiF8): -128.0
 Expected (FP32): 16384.0
-Output (HiFloat8): 16384.0
+Output (HiF8): 16384.0
 relative_error: 0.000000e+00
 
 --- Line 206 of squared_results.txt ---
-Input (FP32): -160.0
+Input (HiF8): -160.0
 Expected (FP32): 25600.0
-Output (HiFloat8): 24576.0
+Output (HiF8): 24576.0
 relative_error: 4.000000e-02
 
 --- Line 207 of squared_results.txt ---
-Input (FP32): -192.0
+Input (HiF8): -192.0
 Expected (FP32): 36864.0
-Output (HiFloat8): 32768.0
+Output (HiF8): 32768.0
 relative_error: 1.111111e-01
 
 --- Line 208 of squared_results.txt ---
-Input (FP32): -224.0
+Input (HiF8): -224.0
 Expected (FP32): 49152.0
-Output (HiFloat8): 49152.0
+Output (HiF8): 49152.0
 relative_error: 0.000000e+00
 
 --- Line 209 of squared_results.txt ---
-Input (FP32): -0.0625
+Input (HiF8): -0.0625
 Expected (FP32): 0.00390625
-Output (HiFloat8): 0.00390625
+Output (HiF8): 0.00390625
 relative_error: 0.000000e+00
 
 --- Line 210 of squared_results.txt ---
-Input (FP32): -0.078125
+Input (HiF8): -0.078125
 Expected (FP32): 0.006103515625
-Output (HiFloat8): 0.005859375
+Output (HiF8): 0.005859375
 relative_error: 4.000000e-02
 
 --- Line 211 of squared_results.txt ---
-Input (FP32): -0.09375
+Input (HiF8): -0.09375
 Expected (FP32): 0.0087890625
-Output (HiFloat8): 0.009765625
+Output (HiF8): 0.009765625
 relative_error: 1.111111e-01
 
 --- Line 212 of squared_results.txt ---
-Input (FP32): -0.109375
+Input (HiF8): -0.109375
 Expected (FP32): 0.011962890625
-Output (HiFloat8): 0.01171875
+Output (HiF8): 0.01171875
 relative_error: 2.040816e-02
 
 --- Line 213 of squared_results.txt ---
-Input (FP32): -0.03125
+Input (HiF8): -0.03125
 Expected (FP32): 0.0009765625
-Output (HiFloat8): 0.0009765625
+Output (HiF8): 0.0009765625
 relative_error: 0.000000e+00
 
 --- Line 214 of squared_results.txt ---
-Input (FP32): -0.0390625
+Input (HiF8): -0.0390625
 Expected (FP32): 0.00152587890625
-Output (HiFloat8): 0.00146484375
+Output (HiF8): 0.00146484375
 relative_error: 4.000000e-02
 
 --- Line 215 of squared_results.txt ---
-Input (FP32): -0.046875
+Input (HiF8): -0.046875
 Expected (FP32): 0.002197265625
-Output (HiFloat8): 0.001953125
+Output (HiF8): 0.001953125
 relative_error: 1.111111e-01
 
 --- Line 216 of squared_results.txt ---
-Input (FP32): -0.0546875
+Input (HiF8): -0.0546875
 Expected (FP32): 0.00299072265625
-Output (HiFloat8): 0.0029296875
+Output (HiF8): 0.0029296875
 relative_error: 2.040816e-02
 
 --- Line 217 of squared_results.txt ---
-Input (FP32): -0.015625
+Input (HiF8): -0.015625
 Expected (FP32): 0.000244140625
-Output (HiFloat8): 0.000244140625
+Output (HiF8): 0.000244140625
 relative_error: 0.000000e+00
 
 --- Line 218 of squared_results.txt ---
-Input (FP32): -0.01953125
+Input (HiF8): -0.01953125
 Expected (FP32): 0.0003814697265625
-Output (HiFloat8): 0.0003662109375
+Output (HiF8): 0.0003662109375
 relative_error: 4.000000e-02
 
 --- Line 219 of squared_results.txt ---
-Input (FP32): -0.0234375
+Input (HiF8): -0.0234375
 Expected (FP32): 0.00054931640625
-Output (HiFloat8): 0.00048828125
+Output (HiF8): 0.00048828125
 relative_error: 1.111111e-01
 
 --- Line 220 of squared_results.txt ---
-Input (FP32): -0.02734375
+Input (HiF8): -0.02734375
 Expected (FP32): 0.0007476806640625
-Output (HiFloat8): 0.000732421875
+Output (HiF8): 0.000732421875
 relative_error: 2.040816e-02
 
 --- Line 221 of squared_results.txt ---
-Input (FP32): -0.0078125
+Input (HiF8): -0.0078125
 Expected (FP32): 6.103515625e-05
-Output (HiFloat8): 6.103515625e-05
+Output (HiF8): 6.103515625e-05
 relative_error: 0.000000e+00
 
 --- Line 222 of squared_results.txt ---
-Input (FP32): -0.009765625
+Input (HiF8): -0.009765625
 Expected (FP32): 9.5367431640625e-05
-Output (HiFloat8): 9.1552734375e-05
+Output (HiF8): 9.1552734375e-05
 relative_error: 4.000000e-02
 
 --- Line 223 of squared_results.txt ---
-Input (FP32): -0.01171875
+Input (HiF8): -0.01171875
 Expected (FP32): 0.0001373291015625
-Output (HiFloat8): 0.0001220703125
+Output (HiF8): 0.0001220703125
 relative_error: 1.111111e-01
 
 --- Line 224 of squared_results.txt ---
-Input (FP32): -0.013671875
+Input (HiF8): -0.013671875
 Expected (FP32): 0.000186920166015625
-Output (HiFloat8): 0.00018310546875
+Output (HiF8): 0.00018310546875
 relative_error: 2.040816e-02
 
 --- Line 225 of squared_results.txt ---
-Input (FP32): -256.0
+Input (HiF8): -256.0
 Expected (FP32): 49152.0
-Output (HiFloat8): 49152.0
+Output (HiF8): 49152.0
 relative_error: 0.000000e+00
 
 --- Line 226 of squared_results.txt ---
-Input (FP32): -384.0
+Input (HiF8): -384.0
 Expected (FP32): 49152.0
-Output (HiFloat8): 49152.0
+Output (HiF8): 49152.0
 relative_error: 0.000000e+00
 
 --- Line 227 of squared_results.txt ---
-Input (FP32): -512.0
+Input (HiF8): -512.0
 Expected (FP32): 49152.0
-Output (HiFloat8): 49152.0
+Output (HiF8): 49152.0
 relative_error: 0.000000e+00
 
 --- Line 228 of squared_results.txt ---
-Input (FP32): -768.0
+Input (HiF8): -768.0
 Expected (FP32): 49152.0
-Output (HiFloat8): 49152.0
+Output (HiF8): 49152.0
 relative_error: 0.000000e+00
 
 --- Line 229 of squared_results.txt ---
-Input (FP32): -1024.0
+Input (HiF8): -1024.0
 Expected (FP32): 49152.0
-Output (HiFloat8): 49152.0
+Output (HiF8): 49152.0
 relative_error: 0.000000e+00
 
 --- Line 230 of squared_results.txt ---
-Input (FP32): -1536.0
+Input (HiF8): -1536.0
 Expected (FP32): 49152.0
-Output (HiFloat8): 49152.0
+Output (HiF8): 49152.0
 relative_error: 0.000000e+00
 
 --- Line 231 of squared_results.txt ---
-Input (FP32): -2048.0
+Input (HiF8): -2048.0
 Expected (FP32): 49152.0
-Output (HiFloat8): 49152.0
+Output (HiF8): 49152.0
 relative_error: 0.000000e+00
 
 --- Line 232 of squared_results.txt ---
-Input (FP32): -3072.0
+Input (HiF8): -3072.0
 Expected (FP32): 49152.0
-Output (HiFloat8): 49152.0
+Output (HiF8): 49152.0
 relative_error: 0.000000e+00
 
 --- Line 233 of squared_results.txt ---
-Input (FP32): -4096.0
+Input (HiF8): -4096.0
 Expected (FP32): 49152.0
-Output (HiFloat8): 49152.0
+Output (HiF8): 49152.0
 relative_error: 0.000000e+00
 
 --- Line 234 of squared_results.txt ---
-Input (FP32): -6144.0
+Input (HiF8): -6144.0
 Expected (FP32): 49152.0
-Output (HiFloat8): 49152.0
+Output (HiF8): 49152.0
 relative_error: 0.000000e+00
 
 --- Line 235 of squared_results.txt ---
-Input (FP32): -8192.0
+Input (HiF8): -8192.0
 Expected (FP32): 49152.0
-Output (HiFloat8): 49152.0
+Output (HiF8): 49152.0
 relative_error: 0.000000e+00
 
 --- Line 236 of squared_results.txt ---
-Input (FP32): -12288.0
+Input (HiF8): -12288.0
 Expected (FP32): 49152.0
-Output (HiFloat8): 49152.0
+Output (HiF8): 49152.0
 relative_error: 0.000000e+00
 
 --- Line 237 of squared_results.txt ---
-Input (FP32): -16384.0
+Input (HiF8): -16384.0
 Expected (FP32): 49152.0
-Output (HiFloat8): 49152.0
+Output (HiF8): 49152.0
 relative_error: 0.000000e+00
 
 --- Line 238 of squared_results.txt ---
-Input (FP32): -24576.0
+Input (HiF8): -24576.0
 Expected (FP32): 49152.0
-Output (HiFloat8): 49152.0
+Output (HiF8): 49152.0
 relative_error: 0.000000e+00
 
 --- Line 239 of squared_results.txt ---
-Input (FP32): -32768.0
+Input (HiF8): -32768.0
 Expected (FP32): 49152.0
-Output (HiFloat8): 49152.0
+Output (HiF8): 49152.0
 relative_error: 0.000000e+00
 
 --- Line 240 of squared_results.txt ---
-Input (FP32): -49152.0
+Input (HiF8): -49152.0
 Expected (FP32): 49152.0
-Output (HiFloat8): 49152.0
+Output (HiF8): 49152.0
 relative_error: 0.000000e+00
 
 --- Line 241 of squared_results.txt ---
-Input (FP32): -0.00390625
+Input (HiF8): -0.00390625
 Expected (FP32): 1.52587890625e-05
-Output (HiFloat8): 1.52587890625e-05
+Output (HiF8): 1.52587890625e-05
 relative_error: 0.000000e+00
 
 --- Line 242 of squared_results.txt ---
-Input (FP32): -0.005859375
+Input (HiF8): -0.005859375
 Expected (FP32): 3.4332275390625e-05
-Output (HiFloat8): 3.0517578125e-05
+Output (HiF8): 3.0517578125e-05
 relative_error: 1.111111e-01
 
 --- Line 243 of squared_results.txt ---
-Input (FP32): -0.001953125
+Input (HiF8): -0.001953125
 Expected (FP32): 3.814697265625e-06
-Output (HiFloat8): 3.814697265625e-06
+Output (HiF8): 3.814697265625e-06
 relative_error: 0.000000e+00
 
 --- Line 244 of squared_results.txt ---
-Input (FP32): -0.0029296875
+Input (HiF8): -0.0029296875
 Expected (FP32): 8.58306884765625e-06
-Output (HiFloat8): 7.62939453125e-06
+Output (HiF8): 7.62939453125e-06
 relative_error: 1.111111e-01
 
 --- Line 245 of squared_results.txt ---
-Input (FP32): -0.0009765625
+Input (HiF8): -0.0009765625
 Expected (FP32): 9.5367431640625e-07
-Output (HiFloat8): 9.5367431640625e-07
+Output (HiF8): 9.5367431640625e-07
 relative_error: 0.000000e+00
 
 --- Line 246 of squared_results.txt ---
-Input (FP32): -0.00146484375
+Input (HiF8): -0.00146484375
 Expected (FP32): 2.1457672119140625e-06
-Output (HiFloat8): 1.9073486328125e-06
+Output (HiF8): 1.9073486328125e-06
 relative_error: 1.111111e-01
 
 --- Line 247 of squared_results.txt ---
-Input (FP32): -0.00048828125
+Input (HiF8): -0.00048828125
 Expected (FP32): 2.384185791015625e-07
-Output (HiFloat8): 2.384185791015625e-07
+Output (HiF8): 2.384185791015625e-07
 relative_error: 0.000000e+00
 
 --- Line 248 of squared_results.txt ---
-Input (FP32): -0.000732421875
+Input (HiF8): -0.000732421875
 Expected (FP32): 5.364418029785156e-07
-Output (HiFloat8): 4.76837158203125e-07
+Output (HiF8): 4.76837158203125e-07
 relative_error: 1.111111e-01
 
 --- Line 249 of squared_results.txt ---
-Input (FP32): -0.000244140625
+Input (HiF8): -0.000244140625
 Expected (FP32): 1.1920928955078125e-07
-Output (HiFloat8): 1.1920928955078125e-07
+Output (HiF8): 1.1920928955078125e-07
 relative_error: 0.000000e+00
 
 --- Line 250 of squared_results.txt ---
-Input (FP32): -0.0003662109375
+Input (HiF8): -0.0003662109375
 Expected (FP32): 1.1920928955078125e-07
-Output (HiFloat8): 1.1920928955078125e-07
+Output (HiF8): 1.1920928955078125e-07
 relative_error: 0.000000e+00
 
 --- Line 251 of squared_results.txt ---
-Input (FP32): -0.0001220703125
+Input (HiF8): -0.0001220703125
 Expected (FP32): 1.1920928955078125e-07
-Output (HiFloat8): 1.1920928955078125e-07
+Output (HiF8): 1.1920928955078125e-07
 relative_error: 0.000000e+00
 
 --- Line 252 of squared_results.txt ---
-Input (FP32): -0.00018310546875
+Input (HiF8): -0.00018310546875
 Expected (FP32): 1.1920928955078125e-07
-Output (HiFloat8): 1.1920928955078125e-07
+Output (HiF8): 1.1920928955078125e-07
 relative_error: 0.000000e+00
 
 --- Line 253 of squared_results.txt ---
-Input (FP32): -6.103515625e-05
+Input (HiF8): -6.103515625e-05
 Expected (FP32): 1.1920928955078125e-07
-Output (HiFloat8): 1.1920928955078125e-07
+Output (HiF8): 1.1920928955078125e-07
 relative_error: 0.000000e+00
 
 --- Line 254 of squared_results.txt ---
-Input (FP32): -9.1552734375e-05
+Input (HiF8): -9.1552734375e-05
 Expected (FP32): 1.1920928955078125e-07
-Output (HiFloat8): 1.1920928955078125e-07
+Output (HiF8): 1.1920928955078125e-07
 relative_error: 0.000000e+00
 
 --- Line 255 of squared_results.txt ---
-Input (FP32): -3.0517578125e-05
+Input (HiF8): -3.0517578125e-05
 Expected (FP32): 1.1920928955078125e-07
-Output (HiFloat8): 1.1920928955078125e-07
+Output (HiF8): 1.1920928955078125e-07
 relative_error: 0.000000e+00
 
 --- Line 256 of squared_results.txt ---
-Input (FP32): -4.57763671875e-05
+Input (HiF8): -4.57763671875e-05
 Expected (FP32): 1.1920928955078125e-07
-Output (HiFloat8): 1.1920928955078125e-07
+Output (HiF8): 1.1920928955078125e-07
 relative_error: 0.000000e+00
 

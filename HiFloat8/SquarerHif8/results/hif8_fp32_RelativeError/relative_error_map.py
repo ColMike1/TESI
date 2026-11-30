@@ -32,7 +32,7 @@ def decode_fp(fp_str):
 
 # Estrae opzionalmente HIF8_IN (8 bit), FP_FROM_HIF8IN (10 bit) e FP_RES (10 bit)
 pattern = re.compile(
-    r"(?:\bHIF8_IN=([01]{8})\b.*?)?\bFP_FROM_HIF8IN=([01]{10})\b.*\bFP_RES=([01]{10})\b"
+    r"(?:\bHIF8_IN=([01]{8})\b.*?)?\bFP_FROM_HIF8IN=([01]{10})\b.*\bFP_FROM_HIF8RES=([01]{10})\b"
 )
 file_path = os.path.join("..", "squared_results.txt")
 
@@ -56,8 +56,11 @@ with open(file_path, 'r', encoding='utf-8') as f:
 
             squared_expected = np.float32(val_fp_in**2)
 
-            if squared_expected < np.float32(2**(-32)):
-                    squared_expected = np.float32(2**(-32))
+            if squared_expected < np.float32(2**(-22)):
+                squared_expected = np.float32(2**(-23))
+
+            if squared_expected > np.float32(2**(15) * 1.5):
+                squared_expected = np.float32(2**(15) * 1.5)
 
                 
             err_rel = abs(squared_expected - val_res) / abs(squared_expected)
@@ -85,8 +88,8 @@ scatter = ax.scatter(
 cbar = plt.colorbar(scatter, ax=ax)
 cbar.set_label('Relative Error (darker = more error)', fontsize=12)
 
-ax.set_title("Squarer Relative Error Map (FP10, FP32)", fontsize=14)
-ax.set_xlabel("FP_IN (decoded)", fontsize=12)
+ax.set_title("Squarer Relative Error Map (HiF8_res, FP32)", fontsize=14)
+ax.set_xlabel("HiF8 in", fontsize=12)
 ax.set_ylabel("Expected Square (FP32)", fontsize=12)
 
 ax.set_xscale('symlog', base=2)

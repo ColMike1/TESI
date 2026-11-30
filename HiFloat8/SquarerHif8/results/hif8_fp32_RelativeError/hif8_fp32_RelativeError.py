@@ -117,9 +117,9 @@ def main():
 
         for line_num, val_fp_in, squared_expected, val_res, err_rel_float in row_details:
             out_file.write(f"--- Line {line_num} of {os.path.basename(INPUT_FILE)} ---\n")
-            out_file.write(f"Input (FP32): {val_fp_in}\n")
+            out_file.write(f"Input (HiF8): {val_fp_in}\n")
             out_file.write(f"Expected (FP32): {squared_expected}\n")
-            out_file.write(f"Output (HiFloat8): {val_res}\n")
+            out_file.write(f"Output (HiF8): {val_res}\n")
             out_file.write(f"relative_error: {err_rel_float:.6e}\n\n")
 
     if relative_errors:

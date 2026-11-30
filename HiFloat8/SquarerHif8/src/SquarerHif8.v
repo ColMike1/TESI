@@ -35,7 +35,7 @@ wire mant_overflow = full_mant_in_squared[7];
 wire [2:0] mant_res = mant_overflow ? full_mant_in_squared[6:4] : full_mant_in_squared[5:3];
 
 // exp_in is in the range [-22, +15]. If:
-// exp_in = -22 -> exp_in*2 = -44. Number of bits needed for rapresent -44 is 7bits in 2'scomplement.
+// exp_in = -23 -> exp_in*2 = -46. Number of bits needed for rapresent -46 is 7bits in 2'scomplement.
 // exp_in = 15  -> exp_in*2 = 30 . Number of bits needed for rapresent 30 is 5bits.
 // We take the max(7bits, 5bits) = 7bits. 
 
