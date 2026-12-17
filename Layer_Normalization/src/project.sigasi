@@ -1,0 +1,11 @@
+{
+    "name": "src",
+    "targets": {
+        "rtl": {
+            "libraryMapping": {
+                "": "work",
+                "LN_1pass_quake_axis.v": "work"
+            }
+        }
+    }
+}

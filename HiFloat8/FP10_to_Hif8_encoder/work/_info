@@ -1,0 +1,70 @@
+m255
+K4
+z2
+!s99 nomlopt
+!s11f vlog 2021.2 2021.04, Apr 14 2021
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 dC:/Users/miche/Desktop/GitRepositories/TESI/HiFloat8/FP10_to_Hif8_encoder
+T_opt
+!s110 1797260982
+VQ@LihoXm1Ee1IXQ>W[H6D1
+04 9 4 work tb_FP_HF8 fast 0
+=2-9828a63ea430-6b2006b5-318-2ad4
+!s124 OEM10U2 
+o-quiet -auto_acc_if_foreign -work work +acc
+Z1 tCvgOpt 0
+n@_opt
+OL;O;2021.2;73
+vFP_to_HiFloat8_converter_EN
+Z2 !s110 1797260981
+!i10b 1
+!s100 >A5e9[ko8Z<OofBJH8bAJ0
+IhJe1ZBTQ6;W;G09SL>OLa3
+R0
+w1797260636
+8src/FP_to_HiFloat8_converter_EN.v
+Fsrc/FP_to_HiFloat8_converter_EN.v
+!i122 0
+L0 32 139
+Z3 VDg1SIo80bB@j0V0VzS_@n1
+Z4 OL;L;2021.2;73
+r1
+!s85 0
+31
+Z5 !s108 1797260981.000000
+!s107 src/FP_to_HiFloat8_converter_EN.v|
+!s90 -reportprogress|300|src/FP_to_HiFloat8_converter_EN.v|
+!i113 0
+Z6 o-L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+R1
+n@f@p_to_@hi@float8_converter_@e@n
+vtb_FP_HF8
+DXx6 sv_std 3 std 0 22 9oUSJO;AeEaW`l:M@^WG92
+R2
+!i10b 1
+!s100 e0YDVT4^OD]94lOD<TiE;1
+I7Vl=VD9A_?^=5o@9W4<5A0
+S1
+R0
+w1797260977
+8tb/tb_FP_HF8.sv
+Ftb/tb_FP_HF8.sv
+!i122 1
+L0 3 144
+R3
+R4
+r1
+!s85 0
+31
+R5
+!s107 tb/tb_FP_HF8.sv|
+!s90 -reportprogress|300|tb/tb_FP_HF8.sv|
+!i113 0
+R6
+R1
+ntb_@f@p_@h@f8
